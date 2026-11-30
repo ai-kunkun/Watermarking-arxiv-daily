@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-11-29T15:12:36.595177+00:00",
+    "last_updated": "2026-11-30T18:33:07.165758+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -3111,6 +3111,23 @@
         "title": "\"Training robust watermarking model may hurt authentication!'' Exploring and Mitigating the Identity Leakage in Robust Watermarking",
         "updated": "2026-05-10"
       },
+      "2605.16239": {
+        "abs_url": "https://arxiv.org/abs/2605.16239",
+        "abstract": "Ownership marks for generative models are usually placed in generated content, decoders, or weights. We ask whether the learned transport dynamics of a flow-matching model can serve as an additional ownership channel. We embed a keyed multi-bit message in the velocity field as a secret spatial code modulated by a temporal carrier. We recover the message by synchronous demodulation of black-box velocity queries, without access to model weights or an image watermark extractor. We demonstrate the method on image and audio generators, with measured feature distances close to those of the corresponding clean controls. We analyze recovery in terms of code geometry, background variation, and query count, and bound paired terminal displacement and terminal-distribution drift under stated regularity assumptions. Modification and transfer experiments show that the mark persists through moderate compression and transfers to students trained to match source velocities. Under function-preserving channel permutations, the velocity verifier retains complete message recovery, while the weight-based baseline recovers no complete messages. Keyless carrier subtraction reduces recovery to near chance, and clean-data fine-tuning reduces recovery. These results establish the feasibility of dynamics-level ownership watermarking for non-adversarial auditing of models that expose velocity queries.",
+        "arxiv_id": "2605.16239",
+        "authors": [
+          "Shuchan Wang"
+        ],
+        "comment": "34 pages, 4 figures, code available at: https://github.com/ShuchanWang/flow-matching-dynamics-watermarking. v2 expands the experimental evaluation to audio generators, adds paired endpoint distortion measurements and model modification and transfer studies, and revises the training objective",
+        "first_seen": "2026-12-01",
+        "introduction_image": "https://arxiv.org/html/2605.16239v2/cifar10_real_reconstructions.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2605.16239",
+        "primary_category": "cs.LG",
+        "published": "2026-05-15",
+        "title": "Dynamics-Level Watermarking of Flow Matching Models with Random Codes",
+        "updated": "2026-11-27"
+      },
       "2607.05261": {
         "abs_url": "https://arxiv.org/abs/2607.05261",
         "abstract": "We present FlowMark, a video watermarking framework guided by automatically predicted object masks. In contrast to prior region-based approaches that require user-supplied mask guidance, FlowMark learns to identify optimal regions for watermark embedding through a dedicated Mask Predictor network. Our end-to-end trainable architecture combines region-aware encoding with noise-augmented training to ensure robustness against compression, geometric transformations, and content variation, while preserving high perceptual quality. Our content-adaptive masking keeps watermark signals coherent with natural video dynamics, effectively eliminating perceptual flicker. Beyond compression robustness, FlowMark maintains reliable watermark recovery under video-native temporal edits (e.g., frame swap, insertion, deletion, resampling, and interpolation) and real-world social media distribution pipelines (e.g., YouTube and Facebook re-encoding). Experimental results on both image and video datasets show that FlowMark reliably embeds $128$-bit messages with up to $50.08$ dB PSNR, offering strong performance for content provenance, temporal authenticity verification, and video integrity protection.",
@@ -3881,6 +3898,27 @@
         "published": "2026-11-09",
         "title": "Ultrasound-Assisted Biometric Watermarking Against Face Video Deepfakes",
         "updated": "2026-11-09"
+      },
+      "2611.16368": {
+        "abs_url": "https://arxiv.org/abs/2611.16368",
+        "abstract": "Proactive image watermarking plays a vital role in safeguarding visual content against unauthorized generative editing by jointly enabling source attribution and tamper localization. However, latent diffusion editors frequently reconstruct unedited background regions outside the target mask, weakening spatial watermark evidence even when the source identifier remains recoverable. This creates a pervasive background reconstruction ambiguity in blind localization, where attenuated responses can stem from either intended edits or incidental background regeneration. To resolve this ambiguity, we propose ReliaGuard, a reconstruction-aware watermarking framework that coordinates reconstruction-stable evidence writing with coarse-to-fine blind reading. On the writing side, ReliaGuard aligns keyed spatial responses across both the protected image and its autoencoder reconstruction while preserving a frozen source-attribution channel under a quantization-aware distortion bound. On the reading side, a unified blind reader first refines a base localization map using image context and background priors, and then fuses native-resolution detail with multiscale representations under paired propagation training, requiring no reference image at inference. Extensive experiments across three image domains show that ReliaGuard achieves 85.61% IoU on complete editing outputs and 94.90% on locally spliced outputs at low background false-positive rates, outperforming the strongest baseline by 45.02 percentage points on complete outputs while achieving 100% decoded identifier-bit accuracy. Across seven image-processing families, it maintains 81.01% and 86.49% localization IoU alongside strong identifier recovery, demonstrating a practical solution for joint attribution and blind edit localization under generative editing.",
+        "arxiv_id": "2611.16368",
+        "authors": [
+          "Hailong Wang",
+          "Wuzheng Tan",
+          "Zixin Zhang",
+          "Xujun Fang",
+          "Fengjuan Gong"
+        ],
+        "comment": "14 pages, 8 figures, 7 tables. Updated version",
+        "first_seen": "2026-12-01",
+        "introduction_image": "https://arxiv.org/html/2611.16368v3/pipeline_EN.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2611.16368",
+        "primary_category": "cs.CV",
+        "published": "2026-11-12",
+        "title": "ReliaGuard: Reconstruction-Aware Watermarking for Source Attribution and Blind Edit Localization",
+        "updated": "2026-11-26"
       },
       "2611.18363": {
         "abs_url": "https://arxiv.org/abs/2611.18363",
@@ -6658,6 +6696,29 @@
         "published": "2026-11-24",
         "title": "HDMark: Holographic Multi-Bit Model Watermarking for Intellectual Property Protection in Hyperdimensional Computing",
         "updated": "2026-11-24"
+      },
+      "2611.36977": {
+        "abs_url": "https://arxiv.org/abs/2611.36977",
+        "abstract": "Many new image generators are fine-tuned from a small number of base models. While most image forensics methods focus on whether an image is real or generated, they do not tell us which generator produced it or how it relates to other models. Here we study this problem in an open-world setting: given a set of outputs, can we identify the registered generator or model family that produced them, or detect that they came from an unseen generator? We introduce LineagePrint, which projects frozen forensic features onto a subspace that separates registered generators and averages them into one fingerprint per set. We use outputs processed in the same way as the test set to center the fingerprint and calibrate the threshold for flagging unseen generators. On sets of 8 images, LineagePrint separates 29 unseen models from 12 registered generators with an AUROC of 0.89 across ten processing pipelines. The strongest out-of-distribution baseline reaches 0.82 with the same set averaging and centering. LineagePrint also outperforms the baselines on a second image dataset and on speech across codecs, and the false-alarm rate stays close to the target. Light descendants and weight merges are often attributed to their base model, while heavy style fine-tunes rarely are. Using the distance to a base model's fingerprint, we verify family membership for 25 documented relatives with an AUROC of 0.92. Models with the same architecture can have different fingerprints: Playground v2, trained from scratch on the SDXL architecture, is as far from SDXL as from SD1 and SD2. Changing only the decoder switches the attribution from SD1 to SD2. By contrast, SDXL, FLUX.1, and SD3.5 are still attributed to their original families when they use another family's autoencoder.",
+        "arxiv_id": "2611.36977",
+        "authors": [
+          "Tianle Chen",
+          "Yuwen Tan",
+          "Wenqi Wang",
+          "Lingxiao Li",
+          "Jike Zhong",
+          "Jean Huang",
+          "Pushkar Singh"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-01",
+        "introduction_image": "https://arxiv.org/html/2611.36977v1/pipeline.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2611.36977",
+        "primary_category": "cs.CV",
+        "published": "2026-11-27",
+        "title": "Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models",
+        "updated": "2026-11-27"
       }
     },
     "Text and LLM Watermarking": {

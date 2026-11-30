@@ -4,23 +4,24 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-11-29 23:12 CST &nbsp; · &nbsp; **Indexed:** 419 unique papers
+**Last updated:** 2026-12-01 02:33 CST &nbsp; · &nbsp; **Indexed:** 422 unique papers
 
 ## Categories
 
-- [Image and Video Watermarking](#image-and-video-watermarking) · 140 papers
+- [Image and Video Watermarking](#image-and-video-watermarking) · 142 papers
 - [Generative AI Watermarking](#generative-ai-watermarking) · 46 papers
 - [Text and LLM Watermarking](#text-and-llm-watermarking) · 147 papers
-- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 128 papers
+- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 129 papers
 
-## Today's additions · 2026-11-29
+## Today's additions · 2026-12-01
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 2 new papers</summary>
 
-- No new papers today.
+- [ReliaGuard: Reconstruction-Aware Watermarking for Source Attribution and Blind Edit Localization](https://arxiv.org/abs/2611.16368) — 2026-11-12
+- [Dynamics-Level Watermarking of Flow Matching Models with Random Codes](https://arxiv.org/abs/2605.16239) — 2026-05-15
 
 </details>
 
@@ -39,9 +40,9 @@ Papers first indexed during today's update, grouped by category.
 </details>
 
 <details>
-<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 0 new papers</summary>
+<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models](https://arxiv.org/abs/2611.36977) — 2026-11-27
 
 </details>
 
@@ -57,7 +58,7 @@ Papers first indexed during today's update, grouped by category.
 
 ## Image and Video Watermarking
 
-**140 papers · newest first**
+**142 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
@@ -65,6 +66,7 @@ Papers first indexed during today's update, grouped by category.
 | **Asymmetric Optical Image Watermarking**<br><sub>Guang Yang</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Asymmetric Optical Image Watermarking" src="https://arxiv.org/html/2611.23350v2/devices.png"> | [Paper](https://arxiv.org/abs/2611.23350)<br>[PDF](https://arxiv.org/pdf/2611.23350)<br>`2611.23350` |
 | **Sequential Semantic-Non-Semantic Watermarking: Robustness Against UnMarker Attacks**<br><sub>Md Ifraham Iqbal</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Sequential Semantic-Non-Semantic Watermarking: Robustness Against UnMarker Attacks" src="https://arxiv.org/html/2611.20115v1/images/visible-and-invisible.jpg"> | [Paper](https://arxiv.org/abs/2611.20115)<br>[PDF](https://arxiv.org/pdf/2611.20115)<br>`2611.20115` |
 | **Adaptable Watermarking: Transforming Image Watermarking Models via Lightweight Adapters**<br><sub>Mehrdad Saberi, Vishal Asnani, Shruti Agarwal et al.</sub> | WACV 2027<br>**2027** | <img width="400" alt="Adaptable Watermarking: Transforming Image Watermarking Models via Lightweight Adapters" src="https://arxiv.org/html/2611.18363v1/method_overview_v2.png"> | [Paper](https://arxiv.org/abs/2611.18363)<br>[PDF](https://arxiv.org/pdf/2611.18363)<br>`2611.18363` |
+| **ReliaGuard: Reconstruction-Aware Watermarking for Source Attribution and Blind Edit Localization**<br><sub>Hailong Wang, Wuzheng Tan, Zixin Zhang et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="ReliaGuard: Reconstruction-Aware Watermarking for Source Attribution and Blind Edit Localization" src="https://arxiv.org/html/2611.16368v3/pipeline_EN.png"> | [Paper](https://arxiv.org/abs/2611.16368)<br>[PDF](https://arxiv.org/pdf/2611.16368)<br>`2611.16368` |
 | **Ultrasound-Assisted Biometric Watermarking Against Face Video Deepfakes**<br><sub>Guodong Liu, Lei Wang, Dongxu Liu et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Ultrasound-Assisted Biometric Watermarking Against Face Video Deepfakes" src="https://arxiv.org/html/2611.11800v1/samples/fig/UltraGuard3.png"> | [Paper](https://arxiv.org/abs/2611.11800)<br>[PDF](https://arxiv.org/pdf/2611.11800)<br>`2611.11800` |
 | **Attack-Resilient Multi-Bit Image Watermarking Framework via Latent Coordinate Sign Clamping**<br><sub>Marjan Beheshti, Ronghua Xu</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Attack-Resilient Multi-Bit Image Watermarking Framework via Latent Coordinate Sign Clamping" src="https://arxiv.org/html/2610.40204v1/fig1_concept_design.png"> | [Paper](https://arxiv.org/abs/2610.40204)<br>[PDF](https://arxiv.org/pdf/2610.40204)<br>`2610.40204` |
 | **Support-guided OOD Removal with Diffusion**<br><sub>Alireza Kheirandish, Sara Fridovich-Keil</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Support-guided OOD Removal with Diffusion" src="https://arxiv.org/html/2610.33194v1/figs/fig_teaser_notitles_per3_fresh_nocifar_drop6_a2w1p7_tight.png"> | [Paper](https://arxiv.org/abs/2610.33194)<br>[PDF](https://arxiv.org/pdf/2610.33194)<br>`2610.33194` |
@@ -101,6 +103,7 @@ Papers first indexed during today's update, grouped by category.
 | **CASIAL: Geometric Distortion Robust Image Watermarking**<br><sub>Yupeng Qiu, Han Fang, Ee-Chien Chang</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="CASIAL: Geometric Distortion Robust Image Watermarking" src="https://arxiv.org/html/2607.26729v1/Fig/rador3.png"> | [Paper](https://arxiv.org/abs/2607.26729)<br>[PDF](https://arxiv.org/pdf/2607.26729)<br>`2607.26729` |
 | **Beyond AI-Generated Labels: Watermarking, Co-Creation, and Conflation of AI-Generation with Disinformation**<br><sub>Federico Germani, Giovanni Spitale</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2607.13082)<br>[PDF](https://arxiv.org/pdf/2607.13082)<br>`2607.13082` |
 | **FlowMark: Mask-Guided Video Watermarking**<br><sub>Vishal Asnani, Shruti Agarwal, John Collomosse</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="FlowMark: Mask-Guided Video Watermarking" src="https://arxiv.org/html/2607.05261v1/teaser_new_ver_2.jpg"> | [Paper](https://arxiv.org/abs/2607.05261)<br>[PDF](https://arxiv.org/pdf/2607.05261)<br>`2607.05261` |
+| **Dynamics-Level Watermarking of Flow Matching Models with Random Codes**<br><sub>Shuchan Wang</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="Dynamics-Level Watermarking of Flow Matching Models with Random Codes" src="https://arxiv.org/html/2605.16239v2/cifar10_real_reconstructions.png"> | [Paper](https://arxiv.org/abs/2605.16239)<br>[PDF](https://arxiv.org/pdf/2605.16239)<br>`2605.16239` |
 | **"Training robust watermarking model may hurt authentication!'' Exploring and Mitigating the Identity Leakage in Robust Watermarking**<br><sub>Xinyu Zhang, Ziping Dong, Qingyu Liu et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="&quot;Training robust watermarking model may hurt authentication!&#x27;&#x27; Exploring and Mitigating the Identity Leakage in Robust Watermarking" src="https://arxiv.org/html/2605.09646v1/x1.png"> | [Paper](https://arxiv.org/abs/2605.09646)<br>[PDF](https://arxiv.org/pdf/2605.09646)<br>`2605.09646` |
 | **CSGuard: Toward Forgery-Resistant Watermarking in Diffusion Models via Compressed Sensing Constraint**<br><sub>Jiewei Lai, Lan Zhang, Chen Tang et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="CSGuard: Toward Forgery-Resistant Watermarking in Diffusion Models via Compressed Sensing Constraint" src="https://arxiv.org/html/2605.01479v1/x1.png"> | [Paper](https://arxiv.org/abs/2605.01479)<br>[PDF](https://arxiv.org/pdf/2605.01479)<br>`2605.01479` |
 | **Breaking Watermarks in the Frequency Domain: A Modulated Diffusion Attack Framework**<br><sub>Chunpeng Wang, Binyan Qu, Xiaoyu Wang et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Breaking Watermarks in the Frequency Domain: A Modulated Diffusion Attack Framework" src="https://arxiv.org/html/2604.22220v1/x1.png"> | [Paper](https://arxiv.org/abs/2604.22220)<br>[PDF](https://arxiv.org/pdf/2604.22220)<br>`2604.22220` |
@@ -411,10 +414,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Model Ownership and Fingerprinting
 
-**128 papers · newest first**
+**129 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models**<br><sub>Tianle Chen, Yuwen Tan, Wenqi Wang et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models" src="https://arxiv.org/html/2611.36977v1/pipeline.png"> | [Paper](https://arxiv.org/abs/2611.36977)<br>[PDF](https://arxiv.org/pdf/2611.36977)<br>`2611.36977` |
 | **HDMark: Holographic Multi-Bit Model Watermarking for Intellectual Property Protection in Hyperdimensional Computing**<br><sub>Hamed Poursiami, Ahmad Tahmasivand, Farshad Soleiman et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="HDMark: Holographic Multi-Bit Model Watermarking for Intellectual Property Protection in Hyperdimensional Computing" src="https://arxiv.org/html/2611.31781v1/fig4_fpga.png"> | [Paper](https://arxiv.org/abs/2611.31781)<br>[PDF](https://arxiv.org/pdf/2611.31781)<br>`2611.31781` |
 | **DistDNA: Language Model Fingerprinting under Stochastic Decoding**<br><sub>Lifan Hu, Qian Yu, Zhaomin Wu et al.</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="DistDNA: Language Model Fingerprinting under Stochastic Decoding" src="https://arxiv.org/html/2611.27831v1/main_svm_confusion.png"> | [Paper](https://arxiv.org/abs/2611.27831)<br>[PDF](https://arxiv.org/pdf/2611.27831)<br>`2611.27831` |
 | **UniReFP: Robust Unified Fingerprinting for Vision Models against Cross-Task Repurposing Attacks**<br><sub>Ziye Geng, Guang Yang, Yihang Chen et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="UniReFP: Robust Unified Fingerprinting for Vision Models against Cross-Task Repurposing Attacks" src="https://arxiv.org/html/2611.25555v1/fig_threatmodel.png"> | [Paper](https://arxiv.org/abs/2611.25555)<br>[PDF](https://arxiv.org/pdf/2611.25555)<br>`2611.25555` |
