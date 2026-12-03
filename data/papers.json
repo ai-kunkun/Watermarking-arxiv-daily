@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-11-30T18:33:07.165758+00:00",
+    "last_updated": "2026-12-03T06:25:37.949972+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -981,6 +981,24 @@
         "published": "2026-10-15",
         "title": "SAMP: Self-Adaptive Margin Prioritization For Robust Diffusion Watermarking",
         "updated": "2026-10-15"
+      },
+      "2612.01318": {
+        "abs_url": "https://arxiv.org/abs/2612.01318",
+        "abstract": "A central security concern in watermarking AI-generated content is resistance to removal attacks. While progress has been made in protecting watermarks, defending against attackers who can adaptively query a detector remains challenging. We study latent-space watermarking for diffusion models, in which an attacker perturbs the watermarked latent representation. We formalize computational robustness against probabilistic polynomial-time (PPT) attackers with adaptive access to a detector oracle and a sampling oracle: no PPT attacker can remove the watermark using a perturbation within a prescribed bound, except with negligible probability, so that within this bound no attacker does better than white noise. Our main result identifies three conditions on a scheme that together suffice for computational robustness: a pseudorandom sampler, selective feedback suppression in the detector, and robustness against attackers with sampler access only. We then enhance an existing scheme that already satisfies the third condition to satisfy all three: the enhanced detector reconstructs the issued latent and bases its decision on the distance to it, thereby limiting the information revealed through detector queries. We prove that the enhanced scheme is computationally robust. Although the guarantee is asymptotic, the security parameter is tied to the latent-space dimension, which is large in practical diffusion models, e.g., 16,384 in Stable Diffusion (SD) 2.1. Empirical analysis on SD 2.1 shows that practical parameter choices are attainable, and black-box attacks that remove the baseline watermark at half the white-noise distortion gain no advantage against ours.",
+        "arxiv_id": "2612.01318",
+        "authors": [
+          "De Zhang Lee",
+          "Ee-Chien Chang"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-03",
+        "introduction_image": null,
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.01318",
+        "primary_category": "cs.CR",
+        "published": "2026-12-01",
+        "title": "Towards Computational Robustness of Latent Diffusion Watermarking Against Removal Attacks with Adaptive Detector Access",
+        "updated": "2026-12-01"
       }
     },
     "Image and Video Watermarking": {
@@ -3995,6 +4013,26 @@
         "published": "2026-11-17",
         "title": "Image Watermarking With Memory Across Reissuance",
         "updated": "2026-11-17"
+      },
+      "2611.38206": {
+        "abs_url": "https://arxiv.org/abs/2611.38206",
+        "abstract": "Image-to-3D reconstruction can disrupt image watermarks by regenerating object appearance and rendering it from new viewpoints. We present WIS3R, an image watermarking framework for blind recovery across viewpoint changes and unseen 3D reconstructors. WIS3R embeds a 32-bit message using content-attached RGB carriers computed from frozen DINO and VGG features by a lightweight network shared between its encoder and decoder. A matched decoder re-estimates the carriers from a single render, requiring no source image, 3D asset, camera pose, or reconstructor identity. The encoder and decoder are trained jointly, while embedding is feed-forward and requires no per-image optimization or reconstruction model at deployment. At 35dB foreground PSNR on held-out objects, training with 2D augmentations alone achieves 77.7% mean bit accuracy across eight unseen reconstructors. Training through one frozen reconstructor, TripoSR, yields 86.2% on TripoSR and 83.7% mean bit accuracy across seven unseen models spanning NERFs, textured meshes, and GSplats, outperforming SOTA image-watermarking baselines, which remain near chance.",
+        "arxiv_id": "2611.38206",
+        "authors": [
+          "Akis Iochanas",
+          "Nikitas Chatzis",
+          "Marios Loizou",
+          "Evangelos Kalogerakis"
+        ],
+        "comment": "20 pages, 7 figures, 15 tables",
+        "first_seen": "2026-12-03",
+        "introduction_image": "https://arxiv.org/html/2611.38206v1/high_level_pipeline.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2611.38206",
+        "primary_category": "cs.CV",
+        "published": "2026-11-27",
+        "title": "WIS3R: Watermarking Images with Zero-Shot Survival across 3D Reconstructors",
+        "updated": "2026-11-27"
       }
     },
     "Model Ownership and Fingerprinting": {
@@ -6719,6 +6757,31 @@
         "published": "2026-11-27",
         "title": "Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models",
         "updated": "2026-11-27"
+      },
+      "2611.41162": {
+        "abs_url": "https://arxiv.org/abs/2611.41162",
+        "abstract": "The substantial computational resources required to train large language models (LLMs) make them valuable intellectual property, raising concerns about model theft and unauthorized deployment. Fingerprinting provides a practical approach to ownership verification by determining whether a suspicious model is derived from a protected source model. However, existing black-box methods often fail to provide reliable verification, as textual signals are unstable under stochastic sampling. This issue is pronounced for reasoning models, where long-form generation amplifies the variability introduced by sampling. Although sampled texts vary, the underlying probability patterns remain relatively stable. Motivated by this insight, this work proposes Token-Level Probability Fingerprinting (TOPF), a robust framework that leverages probability distributions as more stable verification signals than textual outputs. Since derived models tend to preserve probability patterns similar to their sources, TOPF extracts discriminative features by evaluating the token-level probabilities assigned by the source model to responses generated by a suspicious model. Extensive experiments on both reasoning models and standard LLMs demonstrate that TOPF achieves effective verification performance approaching white-box methods. Code is available at https://github.com/YyyxKun/TOPF.",
+        "arxiv_id": "2611.41162",
+        "authors": [
+          "Xiaokun Yang",
+          "Jian Liang",
+          "Anda Cheng",
+          "Jun Feng",
+          "Yesheng Liu",
+          "Yinggui Wang",
+          "Tao Wei",
+          "Ran He",
+          "Tieniu Tan"
+        ],
+        "comment": "Under Review",
+        "first_seen": "2026-12-03",
+        "introduction_image": "https://arxiv.org/html/2611.41162v1/illustration.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2611.41162",
+        "primary_category": "cs.LG",
+        "published": "2026-11-30",
+        "title": "From Textual Outputs to Probabilistic Signatures: Robust Black-Box Model Ownership Verification",
+        "updated": "2026-11-30"
       }
     },
     "Text and LLM Watermarking": {
@@ -9799,6 +9862,24 @@
         "published": "2026-11-25",
         "title": "SOLO: Towards Sample-Faithful and Detectable LLM Watermarking under Repeated Sampling via Content-Anchored Single-Owner Contexts",
         "updated": "2026-11-25"
+      },
+      "2611.39688": {
+        "abs_url": "https://arxiv.org/abs/2611.39688",
+        "abstract": "Pseudorandom error-correcting codes (PRCs) give undetectable and robust watermarks for large language models (LLMs). To our knowledge, the permuted Reed--Solomon code (PRSC) is the most robust PRC against worst-case edits, and its security rests on an asymptotic conjecture that has not been tested at deployable sizes. We give a keyless distinguisher for PRSC that counts the symbols at which two responses agree, a count that the secret permutations leave unchanged. We derive the exact distribution of the agreement count and the resulting sample cost $T\\approx 6/\\sqrt{D}$, where $D$ is the information per pair of responses. The cost $T$ grows as $2^{Θ(k\\log k)}$ in the message dimension $k$, which is superpolynomial in the code length $n$, so it does not contradict the conjecture, which requires $T=\\mathrm{poly}(n)$. Expressed in tokens, the cost depends on the language model only through its mean bit-flip probability $\\bar{p}$ and its embedded bits per token $κ$. Under an i.i.d. symbol model, we show that no dimension $k\\geq 2$ is decodable within the Guruswami--Sudan radius once $\\bar{p}\\geq 1-1/\\sqrt{2}$. With measured GPT-2 and Llama-2-7B statistics at gate $τ=0.2$, this translates to the fact that a 300-word response gives a cost between $2^{29}$ and $2^{58}$ (extra channel noise $η=0.1$ or $0.2$), and $2^{128}$ needs about 1000--1600 words for GPT-2 and 3500--4400 for Llama-2-7B. Our end-to-end experiments on both models, at code length $17$, agree with the predicted cost within about $0.3$ bit in most settings.",
+        "arxiv_id": "2611.39688",
+        "authors": [
+          "Shuiyin Liu",
+          "Amin Sakzad"
+        ],
+        "comment": "12 pages, 7 tables, 1 figure",
+        "first_seen": "2026-12-03",
+        "introduction_image": null,
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2611.39688",
+        "primary_category": "cs.CR",
+        "published": "2026-11-29",
+        "title": "Concrete Cryptanalysis of the Permuted Reed--Solomon Pseudorandom Code for LLM Watermarking",
+        "updated": "2026-11-29"
       }
     }
   }

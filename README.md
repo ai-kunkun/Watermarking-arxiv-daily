@@ -4,45 +4,44 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-01 02:33 CST &nbsp; · &nbsp; **Indexed:** 422 unique papers
+**Last updated:** 2026-12-03 14:25 CST &nbsp; · &nbsp; **Indexed:** 426 unique papers
 
 ## Categories
 
-- [Image and Video Watermarking](#image-and-video-watermarking) · 142 papers
-- [Generative AI Watermarking](#generative-ai-watermarking) · 46 papers
-- [Text and LLM Watermarking](#text-and-llm-watermarking) · 147 papers
-- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 129 papers
+- [Image and Video Watermarking](#image-and-video-watermarking) · 143 papers
+- [Generative AI Watermarking](#generative-ai-watermarking) · 47 papers
+- [Text and LLM Watermarking](#text-and-llm-watermarking) · 148 papers
+- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 130 papers
 
-## Today's additions · 2026-12-01
+## Today's additions · 2026-12-03
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 2 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 1 new papers</summary>
 
-- [ReliaGuard: Reconstruction-Aware Watermarking for Source Attribution and Blind Edit Localization](https://arxiv.org/abs/2611.16368) — 2026-11-12
-- [Dynamics-Level Watermarking of Flow Matching Models with Random Codes](https://arxiv.org/abs/2605.16239) — 2026-05-15
-
-</details>
-
-<details>
-<summary><b><a href="#generative-ai-watermarking">Generative AI Watermarking</a></b> · 0 new papers</summary>
-
-- No new papers today.
+- [WIS3R: Watermarking Images with Zero-Shot Survival across 3D Reconstructors](https://arxiv.org/abs/2611.38206) — 2026-11-27
 
 </details>
 
 <details>
-<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#generative-ai-watermarking">Generative AI Watermarking</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [Towards Computational Robustness of Latent Diffusion Watermarking Against Removal Attacks with Adaptive Detector Access](https://arxiv.org/abs/2612.01318) — 2026-12-01
+
+</details>
+
+<details>
+<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
+
+- [Concrete Cryptanalysis of the Permuted Reed--Solomon Pseudorandom Code for LLM Watermarking](https://arxiv.org/abs/2611.39688) — 2026-11-29
 
 </details>
 
 <details>
 <summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 1 new papers</summary>
 
-- [Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models](https://arxiv.org/abs/2611.36977) — 2026-11-27
+- [From Textual Outputs to Probabilistic Signatures: Robust Black-Box Model Ownership Verification](https://arxiv.org/abs/2611.41162) — 2026-11-30
 
 </details>
 
@@ -58,10 +57,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Image and Video Watermarking
 
-**142 papers · newest first**
+**143 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **WIS3R: Watermarking Images with Zero-Shot Survival across 3D Reconstructors**<br><sub>Akis Iochanas, Nikitas Chatzis, Marios Loizou et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="WIS3R: Watermarking Images with Zero-Shot Survival across 3D Reconstructors" src="https://arxiv.org/html/2611.38206v1/high_level_pipeline.png"> | [Paper](https://arxiv.org/abs/2611.38206)<br>[PDF](https://arxiv.org/pdf/2611.38206)<br>`2611.38206` |
 | **Image Watermarking With Memory Across Reissuance**<br><sub>Xinyuan Li, Yi Nian, Xiaoqin Feng et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Image Watermarking With Memory Across Reissuance" src="https://arxiv.org/html/2611.23363v1/GSF_method_refined_v10_corrected.png"> | [Paper](https://arxiv.org/abs/2611.23363)<br>[PDF](https://arxiv.org/pdf/2611.23363)<br>`2611.23363` |
 | **Asymmetric Optical Image Watermarking**<br><sub>Guang Yang</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Asymmetric Optical Image Watermarking" src="https://arxiv.org/html/2611.23350v2/devices.png"> | [Paper](https://arxiv.org/abs/2611.23350)<br>[PDF](https://arxiv.org/pdf/2611.23350)<br>`2611.23350` |
 | **Sequential Semantic-Non-Semantic Watermarking: Robustness Against UnMarker Attacks**<br><sub>Md Ifraham Iqbal</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Sequential Semantic-Non-Semantic Watermarking: Robustness Against UnMarker Attacks" src="https://arxiv.org/html/2611.20115v1/images/visible-and-invisible.jpg"> | [Paper](https://arxiv.org/abs/2611.20115)<br>[PDF](https://arxiv.org/pdf/2611.20115)<br>`2611.20115` |
@@ -207,10 +207,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Generative AI Watermarking
 
-**46 papers · newest first**
+**47 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Towards Computational Robustness of Latent Diffusion Watermarking Against Removal Attacks with Adaptive Detector Access**<br><sub>De Zhang Lee, Ee-Chien Chang</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.01318)<br>[PDF](https://arxiv.org/pdf/2612.01318)<br>`2612.01318` |
 | **Provably Secure Diffusion Watermarking Against Removal Adversaries with Batched Detector Access**<br><sub>De Zhang Lee, Ee-Chien Chang</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Provably Secure Diffusion Watermarking Against Removal Adversaries with Batched Detector Access" src="https://arxiv.org/html/2610.39189v1/img/sd21_appendix/upscaled_image_5.png"> | [Paper](https://arxiv.org/abs/2610.39189)<br>[PDF](https://arxiv.org/pdf/2610.39189)<br>`2610.39189` |
 | **CLaW: Codec-Guided Adaptive Latent Watermarking for Traceable Diffusion Image Generation**<br><sub>Huangchao Song, Lingyun Yu, Cong Li et al.</sub> | NeurIPS 2026<br>**2026** | <img width="400" alt="CLaW: Codec-Guided Adaptive Latent Watermarking for Traceable Diffusion Image Generation" src="https://arxiv.org/html/2610.39160v1/fig1_user-trace-scenery.png"> | [Paper](https://arxiv.org/abs/2610.39160)<br>[PDF](https://arxiv.org/pdf/2610.39160)<br>`2610.39160` |
 | **SAMP: Self-Adaptive Margin Prioritization For Robust Diffusion Watermarking**<br><sub>Yuhao Xue, Jiuan Zhou, Yu Cheng et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="SAMP: Self-Adaptive Margin Prioritization For Robust Diffusion Watermarking" src="https://arxiv.org/html/2611.00069v1/framework.png"> | [Paper](https://arxiv.org/abs/2611.00069)<br>[PDF](https://arxiv.org/pdf/2611.00069)<br>`2611.00069` |
@@ -260,10 +261,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Text and LLM Watermarking
 
-**147 papers · newest first**
+**148 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Concrete Cryptanalysis of the Permuted Reed--Solomon Pseudorandom Code for LLM Watermarking**<br><sub>Shuiyin Liu, Amin Sakzad</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2611.39688)<br>[PDF](https://arxiv.org/pdf/2611.39688)<br>`2611.39688` |
 | **SOLO: Towards Sample-Faithful and Detectable LLM Watermarking under Repeated Sampling via Content-Anchored Single-Owner Contexts**<br><sub>Zhongliang Guo, Yan Lin, Yifei Qian et al.</sub> | arXiv · cs.AI<br>**2026** | <img width="400" alt="SOLO: Towards Sample-Faithful and Detectable LLM Watermarking under Repeated Sampling via Content-Anchored Single-Owner Contexts" src="https://arxiv.org/html/2611.34190v1/figures/overview.png"> | [Paper](https://arxiv.org/abs/2611.34190)<br>[PDF](https://arxiv.org/pdf/2611.34190)<br>`2611.34190` |
 | **Prevalence Bounds for Edited Watermarked Text: Power Envelopes and Calibration Sensitivity**<br><sub>Kuancheng Ye</sub> | arXiv · stat.ML<br>**2026** | <img width="400" alt="Prevalence Bounds for Edited Watermarked Text: Power Envelopes and Calibration Sensitivity" src="https://arxiv.org/html/2611.17035v1/figures/fig_sequential.png"> | [Paper](https://arxiv.org/abs/2611.17035)<br>[PDF](https://arxiv.org/pdf/2611.17035)<br>`2611.17035` |
 | **Look It Up: Multi-bit LLM Watermarking via Codebook Search**<br><sub>Jarosław Janas, Paweł Morawiecki, Josef Pieprzyk</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Look It Up: Multi-bit LLM Watermarking via Codebook Search" src="https://arxiv.org/html/2611.16890v1/images/watermark_codebook_scheme.png"> | [Paper](https://arxiv.org/abs/2611.16890)<br>[PDF](https://arxiv.org/pdf/2611.16890)<br>`2611.16890` |
@@ -414,10 +416,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Model Ownership and Fingerprinting
 
-**129 papers · newest first**
+**130 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **From Textual Outputs to Probabilistic Signatures: Robust Black-Box Model Ownership Verification**<br><sub>Xiaokun Yang, Jian Liang, Anda Cheng et al.</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="From Textual Outputs to Probabilistic Signatures: Robust Black-Box Model Ownership Verification" src="https://arxiv.org/html/2611.41162v1/illustration.png"> | [Paper](https://arxiv.org/abs/2611.41162)<br>[PDF](https://arxiv.org/pdf/2611.41162)<br>`2611.41162` |
 | **Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models**<br><sub>Tianle Chen, Yuwen Tan, Wenqi Wang et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models" src="https://arxiv.org/html/2611.36977v1/pipeline.png"> | [Paper](https://arxiv.org/abs/2611.36977)<br>[PDF](https://arxiv.org/pdf/2611.36977)<br>`2611.36977` |
 | **HDMark: Holographic Multi-Bit Model Watermarking for Intellectual Property Protection in Hyperdimensional Computing**<br><sub>Hamed Poursiami, Ahmad Tahmasivand, Farshad Soleiman et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="HDMark: Holographic Multi-Bit Model Watermarking for Intellectual Property Protection in Hyperdimensional Computing" src="https://arxiv.org/html/2611.31781v1/fig4_fpga.png"> | [Paper](https://arxiv.org/abs/2611.31781)<br>[PDF](https://arxiv.org/pdf/2611.31781)<br>`2611.31781` |
 | **DistDNA: Language Model Fingerprinting under Stochastic Decoding**<br><sub>Lifan Hu, Qian Yu, Zhaomin Wu et al.</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="DistDNA: Language Model Fingerprinting under Stochastic Decoding" src="https://arxiv.org/html/2611.27831v1/main_svm_confusion.png"> | [Paper](https://arxiv.org/abs/2611.27831)<br>[PDF](https://arxiv.org/pdf/2611.27831)<br>`2611.27831` |
