@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-03T06:25:37.949972+00:00",
+    "last_updated": "2026-12-04T14:25:59.268233+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -999,6 +999,24 @@
         "published": "2026-12-01",
         "title": "Towards Computational Robustness of Latent Diffusion Watermarking Against Removal Attacks with Adaptive Detector Access",
         "updated": "2026-12-01"
+      },
+      "2612.05397": {
+        "abs_url": "https://arxiv.org/abs/2612.05397",
+        "abstract": "Diffusion models can hide a watermark in the random noise from which an image is generated. Attacks that try to remove it are usually judged by one question: does the provider's standard detector still find it? We show that this overstates removal. A verifier can re-run its test in a few cheap ways: invert the image with another number of steps, test the sign-flipped noise, recompress the image, or, in a reference-assisted setting that still holds the original image, align the two first. On 128 Stable Diffusion XL images, these tests find the watermark again in 41 of the 127 images that Imprint appeared to clean, using the attacked image alone, and alignment finds it in 106 of the 128 images cleaned by the Next Frame Prediction Attack (NFPA). To see what lets an attack evade these tests, we trace each route by which information from the original reaches the attacked image, and limit how much each route can carry. If the noisy starting image keeps almost nothing, the image-only tests miss the watermark in 99.8\\% of outputs, but the subject survives in only 7.6\\%. Our pathway-restricted regeneration (PRR) therefore splits the two jobs: it starts from fresh noise, which carries no watermark, and passes content only through DINOv2 features, which describe what the image shows. A data-processing bound limits what an image-only verifier can find to what those features carry. At detection thresholds set on clean images, PRR keeps the main subject and passes every test on 98.6\\% of 1,024 outputs across four Gaussian Shading and Tree-Ring settings, more than every compared attack.",
+        "arxiv_id": "2612.05397",
+        "authors": [
+          "Hon Ming Yam",
+          "Chun Pong Lau"
+        ],
+        "comment": "14 pages, 6 figures, 9 tables",
+        "first_seen": "2026-12-04",
+        "introduction_image": "https://arxiv.org/html/2612.05397v1/fig1_teaser.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.05397",
+        "primary_category": "cs.CV",
+        "published": "2026-12-03",
+        "title": "Native Evasion Is Not Removal: Recovery-Aware Evaluation and Pathway-Restricted Regeneration for Latent Watermarks",
+        "updated": "2026-12-03"
       }
     },
     "Image and Video Watermarking": {
@@ -4033,6 +4051,47 @@
         "published": "2026-11-27",
         "title": "WIS3R: Watermarking Images with Zero-Shot Survival across 3D Reconstructors",
         "updated": "2026-11-27"
+      },
+      "2612.05028": {
+        "abs_url": "https://arxiv.org/abs/2612.05028",
+        "abstract": "As generative AI systems become widely used, reliable identity attribution is increasingly important for protecting dataset copyright, safeguarding model ownership, and tracing AI-generated content. Multi-bit watermarks provide a practical mechanism for these purposes by embedding identity-bearing watermark payloads into datasets, models, or content. When a single watermark scheme is deployed to serve many users, it becomes essential to know how many distinct identities it can reliably distinguish. However, existing evaluations primarily report bit-level metrics, such as bit accuracy, and do not determine either the appropriate encoding strategy for reliably mapping identities to watermark payloads or the user capacity limit. While enumerating all feasible mapping strategies can determine this scale, it becomes computationally prohibitive for long watermark payloads. To fill this gap, we introduce identity capacity (IC), a deployment-oriented metric that quantifies the maximum number of distinct identities that a multi-bit watermark reliably supports under a target transmission condition, together with a search-based method that explores feasible mapping schemes to estimate IC. To ensure this search is practical for long payloads, we further propose a metric-informed initialization strategy to identify the search starting point by leveraging auxiliary information from bit-level metrics. The initialization strategy improves the efficiency of IC estimation by more than $100\\times$ compared to enumeration. Using IC as an evaluation metric, we systematically re-evaluate eight representative audio and image watermarking methods across various mapping schemes and transmission channel conditions. The results reveal that average bit accuracy cannot reliably reflect the practical capacity supported by a multi-bit watermark.",
+        "arxiv_id": "2612.05028",
+        "authors": [
+          "Xiao Ren",
+          "Zhikun Zhang",
+          "Linkang Du",
+          "Yunjun Gao",
+          "Min Chen"
+        ],
+        "comment": "19 pages, 2 figures. To appear in the IEEE Symposium on Security & Privacy, May 2027",
+        "first_seen": "2026-12-04",
+        "introduction_image": "https://arxiv.org/html/2612.05028v1/capacityfig1-8.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.05028",
+        "primary_category": "cs.CR",
+        "published": "2026-12-03",
+        "title": "Bit Accuracy is not Enough: Revisiting User Capacity of Multi-bit Watermarks",
+        "updated": "2026-12-03"
+      },
+      "2612.05475": {
+        "abs_url": "https://arxiv.org/abs/2612.05475",
+        "abstract": "Although existing image watermarking methods are robust to standard distortions, image-to-video (I2V) generation introduces object motion, viewpoint changes, and scene transitions that can progressively weaken watermark evidence across frames. This allows an adversary to exploit this degradation by discarding early frames with stronger watermark evidence and sharing only a later clip. Moreover, usable watermark signals may persist only in parts of the retained frames when the scene changes. These challenges motivate a training framework that models I2V-induced transformations for localized watermark recovery. We propose Temporal Resiliency and Adaptive Instance Localization (TRAIL), a localized watermarking framework trained with an I2V-simulated noise layer for I2V provenance tracing. The layer uses instruction-based image editing with source-preserving prompts to synthesize camera-view variations guided by an empirical I2V transformation prior and to replace backgrounds. We pair the edited images with masks reconstructed using image correspondences to provide adaptive supervision for localized watermark recovery without sampling full I2V sequences during training. Across five I2V generators, TRAIL outperforms WAM by 2.5% and 4.1% in bit accuracy under shot-transition and motion prompts, respectively.",
+        "arxiv_id": "2612.05475",
+        "authors": [
+          "Yu-Feng Chen",
+          "Wei-Han Chen",
+          "Chun-Shien Lu",
+          "Jun-Cheng Chen"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-04",
+        "introduction_image": "https://arxiv.org/html/2612.05475v1/teaser_TRAIL2.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.05475",
+        "primary_category": "cs.CV",
+        "published": "2026-12-03",
+        "title": "Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation",
+        "updated": "2026-12-03"
       }
     },
     "Model Ownership and Fingerprinting": {
@@ -9509,7 +9568,7 @@
         "primary_category": "cs.CR",
         "published": "2026-10-06",
         "title": "Semantic Behavioral Watermarking: Paraphrase-Robust and Forgery-Resistant Provenance for LLM Agents",
-        "updated": "2026-10-06"
+        "updated": "2026-12-03"
       },
       "2610.09339": {
         "abs_url": "https://arxiv.org/abs/2610.09339",
