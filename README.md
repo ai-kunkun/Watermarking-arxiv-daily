@@ -4,7 +4,7 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-04 22:25 CST &nbsp; · &nbsp; **Indexed:** 429 unique papers
+**Last updated:** 2026-12-05 23:17 CST &nbsp; · &nbsp; **Indexed:** 429 unique papers
 
 ## Categories
 
@@ -13,22 +13,21 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 - [Text and LLM Watermarking](#text-and-llm-watermarking) · 148 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 130 papers
 
-## Today's additions · 2026-12-04
+## Today's additions · 2026-12-05
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 2 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
 
-- [Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation](https://arxiv.org/abs/2612.05475) — 2026-12-03
-- [Bit Accuracy is not Enough: Revisiting User Capacity of Multi-bit Watermarks](https://arxiv.org/abs/2612.05028) — 2026-12-03
+- No new papers today.
 
 </details>
 
 <details>
-<summary><b><a href="#generative-ai-watermarking">Generative AI Watermarking</a></b> · 1 new papers</summary>
+<summary><b><a href="#generative-ai-watermarking">Generative AI Watermarking</a></b> · 0 new papers</summary>
 
-- [Native Evasion Is Not Removal: Recovery-Aware Evaluation and Pathway-Restricted Regeneration for Latent Watermarks](https://arxiv.org/abs/2612.05397) — 2026-12-03
+- No new papers today.
 
 </details>
 
