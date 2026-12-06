@@ -4,7 +4,7 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-05 23:17 CST &nbsp; · &nbsp; **Indexed:** 429 unique papers
+**Last updated:** 2026-12-06 23:20 CST &nbsp; · &nbsp; **Indexed:** 429 unique papers
 
 ## Categories
 
@@ -13,7 +13,7 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 - [Text and LLM Watermarking](#text-and-llm-watermarking) · 148 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 130 papers
 
-## Today's additions · 2026-12-05
+## Today's additions · 2026-12-06
 
 Papers first indexed during today's update, grouped by category.
 
