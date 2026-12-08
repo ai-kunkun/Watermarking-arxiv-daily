@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-07T18:38:27.733959+00:00",
+    "last_updated": "2026-12-08T17:46:23.498457+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -448,7 +448,7 @@
         "comment": "Submitted to ACL Rolling Review (ARR). 7 pages, 4 figures",
         "first_seen": "2026-07-22",
         "introduction_image": "https://arxiv.org/html/2601.12376/costplot_fixed.png",
-        "journal_reference": null,
+        "journal_reference": "Findings of the Association for Computational Linguistics: ACL 2026, pp. 43510-43517",
         "pdf_url": "https://arxiv.org/pdf/2601.12376",
         "primary_category": "cs.CL",
         "published": "2026-01-18",
@@ -653,13 +653,13 @@
       },
       "2605.09203": {
         "abs_url": "https://arxiv.org/abs/2605.09203",
-        "abstract": "The literature on watermark removal has largely asked whether an attacker can make the watermark verifier fail while preserving the appearance of the image. This is a useful test, but it does not capture the purpose of removal in applications where watermarks support provenance. In such settings, the attacker wants the image to pass as ordinary content. If the removal process leaves a recognizable statistical trace, the watermark may have disappeared, but deniability has not been restored. We call this missing requirement forensic stealth. We evaluate six recent attacks spanning four different removal strategies and find that all leave strong forensic traces. At a 1% false-positive target, attack-specific detectors identify at least 99% of the removal outputs. In a separate image-by-image assessment of five attacks, only one of 750 outputs removes the watermark, remains within the fidelity budget, and evades forensic detection. The consistency of this result across different mechanisms shows that current evaluation practice overlooks a central part of the security problem. We also ask whether forensic stealth is possible in principle. Under explicit idealized assumptions, we show that exact forensic stealth is possible when a remover preserves source content and resamples the remaining detail from the corresponding clean distribution. In this model, the resulting outputs exactly match the clean-image distribution while remaining within the distortion budget. This shows that removal traces are not inevitable and places the practical difficulty in generating source-appropriate clean variation without damaging the image. We argue that forensic stealth should become part of the standard by which watermark removal is judged.",
+        "abstract": "The literature on watermark removal has largely asked whether an attacker can make the watermark verifier fail while preserving the appearance of the image. This is a useful test, but it does not capture the purpose of removal where watermarks support provenance. In such settings, the attacker wants the image to pass as ordinary content. If the removal process leaves a recognizable statistical trace, the watermark may have disappeared, but deniability has not been restored. We call this missing requirement forensic stealth. We evaluate seven recent attacks spanning four removal strategies and find that all leave strong forensic traces. At a 1% false-positive target, attack-specific detectors identify at least 99% of the removal outputs. Image by image, only two of 3,500 outputs remove the watermark, remain within the fidelity budget, and evade forensic detection. These results show that current evaluation practice overlooks a central part of the security problem. In effect, a remover trades the explicit watermark for an implicit one. We also ask whether forensic stealth is possible in principle. Under explicit idealized assumptions, we show that exact forensic stealth is possible when a remover preserves source content and resamples the remaining detail from the corresponding clean distribution. In this model, the resulting outputs exactly match the clean-image distribution while remaining within the distortion budget. Removal traces are therefore not inevitable, and the practical difficulty lies in generating source-appropriate clean variation without damaging the image. We argue that forensic stealth should become part of the standard by which watermark removal is judged.",
         "arxiv_id": "2605.09203",
         "authors": [
           "Yevin Nikhel Goonatilake",
           "Giuseppe Ateniese"
         ],
-        "comment": "22 pages, including appendices. v2: substantially revised and expanded, with updated empirical evaluation and theoretical analysis",
+        "comment": "19 pages, including appendices",
         "first_seen": "2026-07-22",
         "introduction_image": "https://arxiv.org/html/2605.09203v1/figures/pipeline-overview.png",
         "journal_reference": null,
@@ -667,7 +667,7 @@
         "primary_category": "cs.CR",
         "published": "2026-05-09",
         "title": "Removing the Watermark Is Not Enough: Forensic Stealth in Generative-AI Watermark Removal",
-        "updated": "2026-08-28"
+        "updated": "2026-12-05"
       },
       "2605.25967": {
         "abs_url": "https://arxiv.org/abs/2605.25967",
@@ -3210,7 +3210,7 @@
           "Han Fang",
           "Ee-Chien Chang"
         ],
-        "comment": "14 pages, 9 figures, 6 tables. Supplementary material included",
+        "comment": "Accepted to AAAI 2027. 15 pages, 10 figures, 10 tables. Supplementary material included",
         "first_seen": "2026-07-30",
         "introduction_image": "https://arxiv.org/html/2607.26729v1/Fig/rador3.png",
         "journal_reference": null,
@@ -3218,7 +3218,7 @@
         "primary_category": "cs.CV",
         "published": "2026-07-29",
         "title": "CASIAL: Geometric Distortion Robust Image Watermarking",
-        "updated": "2026-07-29"
+        "updated": "2026-12-07"
       },
       "2607.27800": {
         "abs_url": "https://arxiv.org/abs/2607.27800",
@@ -4092,6 +4092,25 @@
         "published": "2026-12-03",
         "title": "Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation",
         "updated": "2026-12-03"
+      },
+      "2612.08510": {
+        "abs_url": "https://arxiv.org/abs/2612.08510",
+        "abstract": "Two restorations of the same seed elicited different replies from Gemini. The 42.08 dB restoration yielded SynthID detection with partial attribution to Google AI, while the 40.08 dB restoration yielded explicit non-detection. We examined which higher-fidelity outputs reproduced non-detection under a finite query budget. Five of 34 historical same-file groups had conflicting judgments, four across the detection boundary. Of four separately selected historical non-detections, two recurred in both controlled rounds under primary coding and one under conservative coding. None received two explicit statements of marker non-detection on retrospective inspection. Across four new sources, 25 submissions yielded three completed two-round schedules. Two sources elicited explicit detection for both seed and restoration in both rounds. One restoration received only provenance statements, and one source lacked target observations. A repeated answer about origin can leave the watermark question unresolved.",
+        "arxiv_id": "2612.08510",
+        "authors": [
+          "Yang Peng",
+          "Tianyu Zhang",
+          "Shunquan Tan"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-09",
+        "introduction_image": "https://arxiv.org/html/2612.08510v1/source02251.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.08510",
+        "primary_category": "cs.CV",
+        "published": "2026-12-05",
+        "title": "Response Variation and Quality-Constrained Recovery in a Deployed Image-Watermark Verification Workflow",
+        "updated": "2026-12-05"
       }
     },
     "Model Ownership and Fingerprinting": {
@@ -6841,6 +6860,30 @@
         "published": "2026-11-30",
         "title": "From Textual Outputs to Probabilistic Signatures: Robust Black-Box Model Ownership Verification",
         "updated": "2026-11-30"
+      },
+      "2612.09348": {
+        "abs_url": "https://arxiv.org/abs/2612.09348",
+        "abstract": "Text-to-image (T2I) diffusion models are increasingly accelerated through knowledge distillation, which transfers the generative capability of a multi-step teacher model to an efficient student with substantially fewer sampling steps. However, this capability transfer also enables adversaries to derive unauthorized models from protected checkpoints, posing a growing intellectual property risk. While model watermarking provides a practical means of tracing such unauthorized derivatives, existing approaches typically encode ownership evidence as trigger-dependent behaviors or signals attached to individual generations. Such ownership evidence can be substantially weakened after diffusion distillation because these designs do not explicitly account for which watermark properties are preserved during teacher--student transfer. We analyze diffusion distillation from a distributional perspective and identify that watermark properties consistently manifested in the teacher's regular generation behavior repeatedly participate in teacher--student alignment and are therefore more likely to be inherited by the student. Based on this insight, we propose Hereditary Distributional Watermarking (HDW), which embeds a weak frequency-domain statistical property into regular generation for inheritance and amplifies the same property under a private trigger for ownership verification. HDW further aggregates the inherited statistical evidence across multiple generations to enable reliable verification despite post-distillation signal attenuation and sampling variability. Extensive experiments across representative diffusion distillation methods demonstrate that HDW enables reliable post-distillation ownership verification, achieving AUCs of 0.95 and 0.94 on DMD2 and PD, respectively, while preserving generation quality and remaining robust to common image perturbations.",
+        "arxiv_id": "2612.09348",
+        "authors": [
+          "Yaopeng Wang",
+          "Huiyu Xu",
+          "Zhibo Wang",
+          "Xiujin Liu",
+          "Zhichao Li",
+          "Jiacheng Du",
+          "Qiu Wang",
+          "Kui Ren"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-09",
+        "introduction_image": "https://arxiv.org/html/2612.09348v1/Introduction.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.09348",
+        "primary_category": "cs.CR",
+        "published": "2026-12-06",
+        "title": "Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models",
+        "updated": "2026-12-06"
       }
     },
     "Text and LLM Watermarking": {
@@ -9939,6 +9982,26 @@
         "published": "2026-11-29",
         "title": "Concrete Cryptanalysis of the Permuted Reed--Solomon Pseudorandom Code for LLM Watermarking",
         "updated": "2026-11-29"
+      },
+      "2612.09627": {
+        "abs_url": "https://arxiv.org/abs/2612.09627",
+        "abstract": "Multi-bit watermarks embed a message in the text generated by a large language model (LLM) to trace the text back to its user or model. When a text carries a single message, a verifier holding the secret key can recover the message from all tokens in the text. However, a text can contain the outputs of several watermarking services, e.g., in document rewriting or collaborative programming. In such mixed-source text, tokens carrying different messages and unwatermarked tokens are interleaved, which makes the messages hard to recover. In this paper, we consider Binomial-type multi-bit watermarks and formulate the joint recovery of all messages as a maximum a posteriori decoding problem. To solve this problem approximately, we propose Chain-VEM, a variational expectation-maximization algorithm that incorporates a hidden Markov model to capture the local persistence of the watermarks. We prove the convergence of Chain-VEM. We also show that the text length sufficient to recover a message is quadratic in the number of keys if all tokens are used, but linear if only the tokens carrying that message are used. Experiments on synthetic texts and LLM-generated rewrites show that Chain-VEM recovers more messages than the baseline methods, and on synthetic texts its advantage grows with the number of keys.",
+        "arxiv_id": "2612.09627",
+        "authors": [
+          "Rui Zhou",
+          "Licheng Zhao",
+          "Chao Shen",
+          "Wenqiang Pu"
+        ],
+        "comment": "16 pages, 10 figures, 2 tables",
+        "first_seen": "2026-12-09",
+        "introduction_image": null,
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.09627",
+        "primary_category": "cs.CR",
+        "published": "2026-12-06",
+        "title": "Multi-Key Multi-Bit LLM Watermark Recovery From Mixed-Source Text",
+        "updated": "2026-12-06"
       }
     }
   }
