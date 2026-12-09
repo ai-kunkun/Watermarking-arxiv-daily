@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-08T17:46:23.498457+00:00",
+    "last_updated": "2026-12-09T20:05:17.275753+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -6884,6 +6884,23 @@
         "published": "2026-12-06",
         "title": "Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models",
         "updated": "2026-12-06"
+      },
+      "2612.11863": {
+        "abs_url": "https://arxiv.org/abs/2612.11863",
+        "abstract": "We develop Attention Dynamics and Context Spectroscopy (ADCS), a quantitative theoretical framework that establishes contextual relationships among discrete tokens through attention dynamics and represents their evolution in a continuous frequency domain. Using complementary statistical and neural probes, we demonstrate that dataset characteristics can be quantitatively identified through their projections into probe-specific spectral response spaces. This formulation establishes a foundation for interpreting contextual information processing in large language models. We treat attention trajectories as the dynamical objects and construct normalized context line shapes from their accumulated phase response. The theory establishes continuity, order sensitivity, contraction, spectral overlap, mixture geometry, and multi-probe fingerprints. As a first application, four instruments (Bayesian, Pythia, SmolLM2, and SmolVLM) characterize 41 controlled conditions through 164 group spectra. The statistical reference distinguishes context count from statistical separation. On matched records, the probes reveal different spectral relationships among the same groups; controlled contrasts resolve statistical, textual, and visual characteristics. The measurements generalize dataset analysis from nominal diversity to complementary spectral maps. This foundation motivates context-focused LLM training, characteristic model fingerprints, and expert-resolved spectroscopy.",
+        "arxiv_id": "2612.11863",
+        "authors": [
+          "Fu Li"
+        ],
+        "comment": "47 pages, including appendices; streamlined theory-first presentation of attention dynamics, statistical calibration, complementary probes, and dataset characterization. Original derivations, figures, numerical tables, and 41-condition experimental evidence retained",
+        "first_seen": "2026-12-10",
+        "introduction_image": "https://arxiv.org/html/2612.11863v1/figures/03_group_and_total_spectra.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.11863",
+        "primary_category": "cs.LG",
+        "published": "2026-12-07",
+        "title": "Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes",
+        "updated": "2026-12-07"
       }
     },
     "Text and LLM Watermarking": {
@@ -10002,6 +10019,34 @@
         "published": "2026-12-06",
         "title": "Multi-Key Multi-Bit LLM Watermark Recovery From Mixed-Source Text",
         "updated": "2026-12-06"
+      },
+      "2612.12290": {
+        "abs_url": "https://arxiv.org/abs/2612.12290",
+        "abstract": "Text watermarking enables the detection of model-generated text by embedding a statistical signal during generation. A central challenge is to achieve reliable detection while preserving generation quality and diversity. We introduce textGrain, an unbiased watermarking method that balances detection power and generation diversity through a continuously adjustable budget for entropy reduction. The method is entropy-calibrated by specifying the allowable entropy reduction at each token position as a fraction of the original next-token sampling entropy. We formulate watermarking as entropy-regularized optimal transport where the regularizer is the reduction in sampling entropy, which equals the mutual information between the sampled token and keyed pseudorandomness. This formulation directly connects the watermark signal used for detection to the reduction in sampling randomness. To reduce computational cost, we develop a construction based on vocabulary blocks and integrate it with speculative sampling. Our experiments demonstrate competitive trade-offs between detection power and generation diversity across a range of settings.",
+        "arxiv_id": "2612.12290",
+        "authors": [
+          "Xiang Li",
+          "Garrett Wen",
+          "Xiaohong Chen",
+          "Qi Long",
+          "Jiayu Bai",
+          "Arzav Jain",
+          "Florent Joly",
+          "Mike Lam",
+          "Victor Snyder-Graf",
+          "Qingquan Song",
+          "Minglei Zhu",
+          "Weijie Su"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-10",
+        "introduction_image": "https://arxiv.org/html/2612.12290v1/parameter-ablation.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.12290",
+        "primary_category": "cs.CL",
+        "published": "2026-12-08",
+        "title": "textGrain: Entropy-Calibrated Watermarking for Language Model Text",
+        "updated": "2026-12-08"
       }
     }
   }

@@ -4,23 +4,23 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-09 01:46 CST &nbsp; · &nbsp; **Indexed:** 432 unique papers
+**Last updated:** 2026-12-10 04:05 CST &nbsp; · &nbsp; **Indexed:** 434 unique papers
 
 ## Categories
 
 - [Image and Video Watermarking](#image-and-video-watermarking) · 146 papers
 - [Generative AI Watermarking](#generative-ai-watermarking) · 48 papers
-- [Text and LLM Watermarking](#text-and-llm-watermarking) · 149 papers
-- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 131 papers
+- [Text and LLM Watermarking](#text-and-llm-watermarking) · 150 papers
+- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 132 papers
 
-## Today's additions · 2026-12-09
+## Today's additions · 2026-12-10
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 1 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
 
-- [Response Variation and Quality-Constrained Recovery in a Deployed Image-Watermark Verification Workflow](https://arxiv.org/abs/2612.08510) — 2026-12-05
+- No new papers today.
 
 </details>
 
@@ -34,14 +34,14 @@ Papers first indexed during today's update, grouped by category.
 <details>
 <summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
 
-- [Multi-Key Multi-Bit LLM Watermark Recovery From Mixed-Source Text](https://arxiv.org/abs/2612.09627) — 2026-12-06
+- [textGrain: Entropy-Calibrated Watermarking for Language Model Text](https://arxiv.org/abs/2612.12290) — 2026-12-08
 
 </details>
 
 <details>
 <summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 1 new papers</summary>
 
-- [Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models](https://arxiv.org/abs/2612.09348) — 2026-12-06
+- [Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes](https://arxiv.org/abs/2612.11863) — 2026-12-07
 
 </details>
 
@@ -265,10 +265,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Text and LLM Watermarking
 
-**149 papers · newest first**
+**150 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **textGrain: Entropy-Calibrated Watermarking for Language Model Text**<br><sub>Xiang Li, Garrett Wen, Xiaohong Chen et al.</sub> | arXiv · cs.CL<br>**2026** | <img width="400" alt="textGrain: Entropy-Calibrated Watermarking for Language Model Text" src="https://arxiv.org/html/2612.12290v1/parameter-ablation.png"> | [Paper](https://arxiv.org/abs/2612.12290)<br>[PDF](https://arxiv.org/pdf/2612.12290)<br>`2612.12290` |
 | **Multi-Key Multi-Bit LLM Watermark Recovery From Mixed-Source Text**<br><sub>Rui Zhou, Licheng Zhao, Chao Shen et al.</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.09627)<br>[PDF](https://arxiv.org/pdf/2612.09627)<br>`2612.09627` |
 | **Concrete Cryptanalysis of the Permuted Reed--Solomon Pseudorandom Code for LLM Watermarking**<br><sub>Shuiyin Liu, Amin Sakzad</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2611.39688)<br>[PDF](https://arxiv.org/pdf/2611.39688)<br>`2611.39688` |
 | **SOLO: Towards Sample-Faithful and Detectable LLM Watermarking under Repeated Sampling via Content-Anchored Single-Owner Contexts**<br><sub>Zhongliang Guo, Yan Lin, Yifei Qian et al.</sub> | arXiv · cs.AI<br>**2026** | <img width="400" alt="SOLO: Towards Sample-Faithful and Detectable LLM Watermarking under Repeated Sampling via Content-Anchored Single-Owner Contexts" src="https://arxiv.org/html/2611.34190v1/figures/overview.png"> | [Paper](https://arxiv.org/abs/2611.34190)<br>[PDF](https://arxiv.org/pdf/2611.34190)<br>`2611.34190` |
@@ -421,10 +422,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Model Ownership and Fingerprinting
 
-**131 papers · newest first**
+**132 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes**<br><sub>Fu Li</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes" src="https://arxiv.org/html/2612.11863v1/figures/03_group_and_total_spectra.png"> | [Paper](https://arxiv.org/abs/2612.11863)<br>[PDF](https://arxiv.org/pdf/2612.11863)<br>`2612.11863` |
 | **Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models**<br><sub>Yaopeng Wang, Huiyu Xu, Zhibo Wang et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models" src="https://arxiv.org/html/2612.09348v1/Introduction.png"> | [Paper](https://arxiv.org/abs/2612.09348)<br>[PDF](https://arxiv.org/pdf/2612.09348)<br>`2612.09348` |
 | **From Textual Outputs to Probabilistic Signatures: Robust Black-Box Model Ownership Verification**<br><sub>Xiaokun Yang, Jian Liang, Anda Cheng et al.</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="From Textual Outputs to Probabilistic Signatures: Robust Black-Box Model Ownership Verification" src="https://arxiv.org/html/2611.41162v1/illustration.png"> | [Paper](https://arxiv.org/abs/2611.41162)<br>[PDF](https://arxiv.org/pdf/2611.41162)<br>`2611.41162` |
 | **Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models**<br><sub>Tianle Chen, Yuwen Tan, Wenqi Wang et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models" src="https://arxiv.org/html/2611.36977v1/pipeline.png"> | [Paper](https://arxiv.org/abs/2611.36977)<br>[PDF](https://arxiv.org/pdf/2611.36977)<br>`2611.36977` |
