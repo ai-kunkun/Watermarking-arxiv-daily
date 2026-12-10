@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-09T20:05:17.275753+00:00",
+    "last_updated": "2026-12-10T22:02:51.522985+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -10047,6 +10047,26 @@
         "published": "2026-12-08",
         "title": "textGrain: Entropy-Calibrated Watermarking for Language Model Text",
         "updated": "2026-12-08"
+      },
+      "2612.14891": {
+        "abs_url": "https://arxiv.org/abs/2612.14891",
+        "abstract": "Large language models have increased the need to mark AI-generated text to combat disinformation and other abuses. Watermarking generated text, however, solves only part of the problem, since not all language models are watermarked and watermarks are easy to remove. A better solution to the problem is to mark genuine human text instead. However, that requires embedding a watermark into existing text post hoc. Many suitable text watermarks were proposed before the advent of large language models. Yet, few post-hoc watermarks that use state-of-the-art language technology exist, and generation-time watermarks, while adaptable, are ill-suited to the task. This paper proposes TraitMark, a new training-free and robust semantic post-hoc watermark that combines high detection rates with high text quality and can be detected using a theoretically grounded null hypothesis.",
+        "arxiv_id": "2612.14891",
+        "authors": [
+          "Janek Bevendorff",
+          "Alexandra Kublikova",
+          "Henry Plutz",
+          "Benno Stein"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-11",
+        "introduction_image": "https://arxiv.org/html/2612.14891v1/score-distribution-ordinary-positional-all-normal-z_score.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.14891",
+        "primary_category": "cs.CL",
+        "published": "2026-12-09",
+        "title": "Leaving a Trait With TraitMark: Semantic Post-Hoc Text Watermarking",
+        "updated": "2026-12-09"
       }
     }
   }
