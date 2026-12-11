@@ -4,7 +4,7 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-11 06:02 CST &nbsp; · &nbsp; **Indexed:** 435 unique papers
+**Last updated:** 2026-12-12 06:57 CST &nbsp; · &nbsp; **Indexed:** 435 unique papers
 
 ## Categories
 
@@ -13,7 +13,7 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 - [Text and LLM Watermarking](#text-and-llm-watermarking) · 151 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 132 papers
 
-## Today's additions · 2026-12-11
+## Today's additions · 2026-12-12
 
 Papers first indexed during today's update, grouped by category.
 
@@ -32,9 +32,9 @@ Papers first indexed during today's update, grouped by category.
 </details>
 
 <details>
-<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
+<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 0 new papers</summary>
 
-- [Leaving a Trait With TraitMark: Semantic Post-Hoc Text Watermarking](https://arxiv.org/abs/2612.14891) — 2026-12-09
+- No new papers today.
 
 </details>
 
