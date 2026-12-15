@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-13T20:59:41.100362+00:00",
+    "last_updated": "2026-12-15T00:46:16.289194+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -4111,6 +4111,26 @@
         "published": "2026-12-05",
         "title": "Response Variation and Quality-Constrained Recovery in a Deployed Image-Watermark Verification Workflow",
         "updated": "2026-12-05"
+      },
+      "2612.19030": {
+        "abs_url": "https://arxiv.org/abs/2612.19030",
+        "abstract": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error after editing and diffusion inversion. Motivated by the observation that different edits affect different latent directions, we analyze how editing perturbations propagate through diffusion inversion. Under a Gaussian data model, we show that inversion can attenuate perturbations along directions with large data variance. Drawing on high-dimensional covariance estimation, we learn stable subspaces from latent recovery errors by exploiting covariance structure in the Fourier basis. Building on Gunn, Zhao, and Song (ICLR, 2025), we embed pseudorandom codewords in the learned orthonormal subspace. Under an anisotropic Gaussian recovery-error model, we establish a regime in which restricting the code to low-variance coordinates yields asymptotically perfect detection, whereas the full-dimensional detector has no asymptotic power beyond its false-positive rate. Our construction preserves the marginal generation distribution and inherits computational undetectability under the PRC security assumptions. EigenMark demonstrates substantial improvements in robustness over existing watermarking algorithms without compromising image quality. Across 16 edits, mean detection improves over the full-dimensional PRC watermark of Gunn et al. from 66.6% to 95.0% on MS-COCO and from 67.3% to 96.3% on Stable Diffusion Prompts.",
+        "arxiv_id": "2612.19030",
+        "authors": [
+          "Syamantak Kumar",
+          "Brian Jiang",
+          "Noah Golowich",
+          "Purnamrita Sarkar"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-15",
+        "introduction_image": "https://arxiv.org/html/2612.19030v1/covariance_structure.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.19030",
+        "primary_category": "cs.CR",
+        "published": "2026-12-11",
+        "title": "EigenMark : Robust and Undetectable Image Watermarking",
+        "updated": "2026-12-11"
       }
     },
     "Model Ownership and Fingerprinting": {

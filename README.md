@@ -4,23 +4,23 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-14 04:59 CST &nbsp; · &nbsp; **Indexed:** 435 unique papers
+**Last updated:** 2026-12-15 08:46 CST &nbsp; · &nbsp; **Indexed:** 436 unique papers
 
 ## Categories
 
-- [Image and Video Watermarking](#image-and-video-watermarking) · 146 papers
+- [Image and Video Watermarking](#image-and-video-watermarking) · 147 papers
 - [Generative AI Watermarking](#generative-ai-watermarking) · 48 papers
 - [Text and LLM Watermarking](#text-and-llm-watermarking) · 151 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 132 papers
 
-## Today's additions · 2026-12-14
+## Today's additions · 2026-12-15
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [EigenMark : Robust and Undetectable Image Watermarking](https://arxiv.org/abs/2612.19030) — 2026-12-11
 
 </details>
 
@@ -57,10 +57,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Image and Video Watermarking
 
-**146 papers · newest first**
+**147 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **EigenMark : Robust and Undetectable Image Watermarking**<br><sub>Syamantak Kumar, Brian Jiang, Noah Golowich et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="EigenMark : Robust and Undetectable Image Watermarking" src="https://arxiv.org/html/2612.19030v1/covariance_structure.png"> | [Paper](https://arxiv.org/abs/2612.19030)<br>[PDF](https://arxiv.org/pdf/2612.19030)<br>`2612.19030` |
 | **Response Variation and Quality-Constrained Recovery in a Deployed Image-Watermark Verification Workflow**<br><sub>Yang Peng, Tianyu Zhang, Shunquan Tan</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Response Variation and Quality-Constrained Recovery in a Deployed Image-Watermark Verification Workflow" src="https://arxiv.org/html/2612.08510v1/source02251.png"> | [Paper](https://arxiv.org/abs/2612.08510)<br>[PDF](https://arxiv.org/pdf/2612.08510)<br>`2612.08510` |
 | **Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation**<br><sub>Yu-Feng Chen, Wei-Han Chen, Chun-Shien Lu et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation" src="https://arxiv.org/html/2612.05475v1/teaser_TRAIL2.png"> | [Paper](https://arxiv.org/abs/2612.05475)<br>[PDF](https://arxiv.org/pdf/2612.05475)<br>`2612.05475` |
 | **Bit Accuracy is not Enough: Revisiting User Capacity of Multi-bit Watermarks**<br><sub>Xiao Ren, Zhikun Zhang, Linkang Du et al.</sub> | the IEEE Symposium on Security &amp; Privacy, May 2027<br>**2027** | <img width="400" alt="Bit Accuracy is not Enough: Revisiting User Capacity of Multi-bit Watermarks" src="https://arxiv.org/html/2612.05028v1/capacityfig1-8.png"> | [Paper](https://arxiv.org/abs/2612.05028)<br>[PDF](https://arxiv.org/pdf/2612.05028)<br>`2612.05028` |
