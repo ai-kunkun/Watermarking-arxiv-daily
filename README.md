@@ -4,7 +4,7 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-16 09:58 CST &nbsp; · &nbsp; **Indexed:** 437 unique papers
+**Last updated:** 2026-12-17 00:46 CST &nbsp; · &nbsp; **Indexed:** 437 unique papers
 
 ## Categories
 
@@ -13,7 +13,7 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 - [Text and LLM Watermarking](#text-and-llm-watermarking) · 152 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 133 papers
 
-## Today's additions · 2026-12-16
+## Today's additions · 2026-12-17
 
 Papers first indexed during today's update, grouped by category.
 
@@ -32,16 +32,16 @@ Papers first indexed during today's update, grouped by category.
 </details>
 
 <details>
-<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
+<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 0 new papers</summary>
 
-- [Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation](https://arxiv.org/abs/2612.19098) — 2026-11-25
+- No new papers today.
 
 </details>
 
 <details>
-<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 1 new papers</summary>
+<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 0 new papers</summary>
 
-- [Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation](https://arxiv.org/abs/2612.19098) — 2026-11-25
+- No new papers today.
 
 </details>
 
