@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-15T00:46:16.289194+00:00",
+    "last_updated": "2026-12-16T01:58:28.624649+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -6921,6 +6921,23 @@
         "published": "2026-12-07",
         "title": "Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes",
         "updated": "2026-12-07"
+      },
+      "2612.19098": {
+        "abs_url": "https://arxiv.org/abs/2612.19098",
+        "abstract": "Providers watermark the outputs of large language models partly so that a model distilled from those outputs inherits a detectable trace. We ask what happens when a student is distilled from several watermarked teachers, each holding an independent secret key: do the watermarks superpose, and can each still be detected? We give a model in which the question has a sharp answer. Independent keys never interfere: in the student, teacher $i$'s signal is its single-teacher signal scaled by the weight $α_i$ the student gives to teacher $i$. All $K$ watermarks therefore remain detectable, and the only cost is dilution, whose size depends on the watermark and on the student. (i) For red--green watermarks with bias $δ$ and a common base model, a token-mixing student needs $Θ(\\log(1/η)/(α_i^2δ^2))$ tokens at false-positive rate $η$ and constant power; with $K$ equal teachers the cost is quadratic in $K$. (ii) For every watermark and every student in our class, $Ω(\\log(1/η)/(α_i H))$ tokens are necessary, where $H$ is the per-token entropy; under token mixing, $Ω(\\log(1/β)/α_i)$ are also necessary for miss rate $β$. (iii) When the per-token min-entropy is large, a distortion-free watermark (the Gumbel scheme) with a tail-count detector attains these bounds up to constants, so it dilutes linearly, not quadratically. (iv) A perfect student, which reproduces the mixture of the teachers' document distributions, does not superpose the watermarks but segregates them: each document carries one full-strength watermark, no detector finds teacher $i$ in a single document with probability much above $α_i$, and the total cost is linear in $1/α_i$ up to a logarithm. Thus $n$ student tokens can identify $Θ(\\sqrt{n})$ equally weighted red--green teachers under token mixing, up to logarithms, against nearly $n$ for Gumbel teachers.",
+        "arxiv_id": "2612.19098",
+        "authors": [
+          "Jiayu Li"
+        ],
+        "comment": "13 pages, 2 figures",
+        "first_seen": "2026-12-16",
+        "introduction_image": null,
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.19098",
+        "primary_category": "cs.LG",
+        "published": "2026-11-25",
+        "title": "Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation",
+        "updated": "2026-11-25"
       }
     },
     "Text and LLM Watermarking": {
@@ -10087,6 +10104,23 @@
         "published": "2026-12-09",
         "title": "Leaving a Trait With TraitMark: Semantic Post-Hoc Text Watermarking",
         "updated": "2026-12-09"
+      },
+      "2612.19098": {
+        "abs_url": "https://arxiv.org/abs/2612.19098",
+        "abstract": "Providers watermark the outputs of large language models partly so that a model distilled from those outputs inherits a detectable trace. We ask what happens when a student is distilled from several watermarked teachers, each holding an independent secret key: do the watermarks superpose, and can each still be detected? We give a model in which the question has a sharp answer. Independent keys never interfere: in the student, teacher $i$'s signal is its single-teacher signal scaled by the weight $α_i$ the student gives to teacher $i$. All $K$ watermarks therefore remain detectable, and the only cost is dilution, whose size depends on the watermark and on the student. (i) For red--green watermarks with bias $δ$ and a common base model, a token-mixing student needs $Θ(\\log(1/η)/(α_i^2δ^2))$ tokens at false-positive rate $η$ and constant power; with $K$ equal teachers the cost is quadratic in $K$. (ii) For every watermark and every student in our class, $Ω(\\log(1/η)/(α_i H))$ tokens are necessary, where $H$ is the per-token entropy; under token mixing, $Ω(\\log(1/β)/α_i)$ are also necessary for miss rate $β$. (iii) When the per-token min-entropy is large, a distortion-free watermark (the Gumbel scheme) with a tail-count detector attains these bounds up to constants, so it dilutes linearly, not quadratically. (iv) A perfect student, which reproduces the mixture of the teachers' document distributions, does not superpose the watermarks but segregates them: each document carries one full-strength watermark, no detector finds teacher $i$ in a single document with probability much above $α_i$, and the total cost is linear in $1/α_i$ up to a logarithm. Thus $n$ student tokens can identify $Θ(\\sqrt{n})$ equally weighted red--green teachers under token mixing, up to logarithms, against nearly $n$ for Gumbel teachers.",
+        "arxiv_id": "2612.19098",
+        "authors": [
+          "Jiayu Li"
+        ],
+        "comment": "13 pages, 2 figures",
+        "first_seen": "2026-12-16",
+        "introduction_image": null,
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.19098",
+        "primary_category": "cs.LG",
+        "published": "2026-11-25",
+        "title": "Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation",
+        "updated": "2026-11-25"
       }
     }
   }

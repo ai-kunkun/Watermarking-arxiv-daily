@@ -4,23 +4,23 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-15 08:46 CST &nbsp; · &nbsp; **Indexed:** 436 unique papers
+**Last updated:** 2026-12-16 09:58 CST &nbsp; · &nbsp; **Indexed:** 437 unique papers
 
 ## Categories
 
 - [Image and Video Watermarking](#image-and-video-watermarking) · 147 papers
 - [Generative AI Watermarking](#generative-ai-watermarking) · 48 papers
-- [Text and LLM Watermarking](#text-and-llm-watermarking) · 151 papers
-- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 132 papers
+- [Text and LLM Watermarking](#text-and-llm-watermarking) · 152 papers
+- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 133 papers
 
-## Today's additions · 2026-12-15
+## Today's additions · 2026-12-16
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 1 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
 
-- [EigenMark : Robust and Undetectable Image Watermarking](https://arxiv.org/abs/2612.19030) — 2026-12-11
+- No new papers today.
 
 </details>
 
@@ -32,16 +32,16 @@ Papers first indexed during today's update, grouped by category.
 </details>
 
 <details>
-<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation](https://arxiv.org/abs/2612.19098) — 2026-11-25
 
 </details>
 
 <details>
-<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 0 new papers</summary>
+<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation](https://arxiv.org/abs/2612.19098) — 2026-11-25
 
 </details>
 
@@ -266,7 +266,7 @@ Papers first indexed during today's update, grouped by category.
 
 ## Text and LLM Watermarking
 
-**151 papers · newest first**
+**152 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
@@ -274,6 +274,7 @@ Papers first indexed during today's update, grouped by category.
 | **textGrain: Entropy-Calibrated Watermarking for Language Model Text**<br><sub>Xiang Li, Garrett Wen, Xiaohong Chen et al.</sub> | arXiv · cs.CL<br>**2026** | <img width="400" alt="textGrain: Entropy-Calibrated Watermarking for Language Model Text" src="https://arxiv.org/html/2612.12290v1/parameter-ablation.png"> | [Paper](https://arxiv.org/abs/2612.12290)<br>[PDF](https://arxiv.org/pdf/2612.12290)<br>`2612.12290` |
 | **Multi-Key Multi-Bit LLM Watermark Recovery From Mixed-Source Text**<br><sub>Rui Zhou, Licheng Zhao, Chao Shen et al.</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.09627)<br>[PDF](https://arxiv.org/pdf/2612.09627)<br>`2612.09627` |
 | **Concrete Cryptanalysis of the Permuted Reed--Solomon Pseudorandom Code for LLM Watermarking**<br><sub>Shuiyin Liu, Amin Sakzad</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2611.39688)<br>[PDF](https://arxiv.org/pdf/2611.39688)<br>`2611.39688` |
+| **Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation**<br><sub>Jiayu Li</sub> | arXiv · cs.LG<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.19098)<br>[PDF](https://arxiv.org/pdf/2612.19098)<br>`2612.19098` |
 | **SOLO: Towards Sample-Faithful and Detectable LLM Watermarking under Repeated Sampling via Content-Anchored Single-Owner Contexts**<br><sub>Zhongliang Guo, Yan Lin, Yifei Qian et al.</sub> | arXiv · cs.AI<br>**2026** | <img width="400" alt="SOLO: Towards Sample-Faithful and Detectable LLM Watermarking under Repeated Sampling via Content-Anchored Single-Owner Contexts" src="https://arxiv.org/html/2611.34190v1/figures/overview.png"> | [Paper](https://arxiv.org/abs/2611.34190)<br>[PDF](https://arxiv.org/pdf/2611.34190)<br>`2611.34190` |
 | **Prevalence Bounds for Edited Watermarked Text: Power Envelopes and Calibration Sensitivity**<br><sub>Kuancheng Ye</sub> | arXiv · stat.ML<br>**2026** | <img width="400" alt="Prevalence Bounds for Edited Watermarked Text: Power Envelopes and Calibration Sensitivity" src="https://arxiv.org/html/2611.17035v1/figures/fig_sequential.png"> | [Paper](https://arxiv.org/abs/2611.17035)<br>[PDF](https://arxiv.org/pdf/2611.17035)<br>`2611.17035` |
 | **Look It Up: Multi-bit LLM Watermarking via Codebook Search**<br><sub>Jarosław Janas, Paweł Morawiecki, Josef Pieprzyk</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Look It Up: Multi-bit LLM Watermarking via Codebook Search" src="https://arxiv.org/html/2611.16890v1/images/watermark_codebook_scheme.png"> | [Paper](https://arxiv.org/abs/2611.16890)<br>[PDF](https://arxiv.org/pdf/2611.16890)<br>`2611.16890` |
@@ -424,7 +425,7 @@ Papers first indexed during today's update, grouped by category.
 
 ## Model Ownership and Fingerprinting
 
-**132 papers · newest first**
+**133 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
@@ -432,6 +433,7 @@ Papers first indexed during today's update, grouped by category.
 | **Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models**<br><sub>Yaopeng Wang, Huiyu Xu, Zhibo Wang et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models" src="https://arxiv.org/html/2612.09348v1/Introduction.png"> | [Paper](https://arxiv.org/abs/2612.09348)<br>[PDF](https://arxiv.org/pdf/2612.09348)<br>`2612.09348` |
 | **From Textual Outputs to Probabilistic Signatures: Robust Black-Box Model Ownership Verification**<br><sub>Xiaokun Yang, Jian Liang, Anda Cheng et al.</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="From Textual Outputs to Probabilistic Signatures: Robust Black-Box Model Ownership Verification" src="https://arxiv.org/html/2611.41162v1/illustration.png"> | [Paper](https://arxiv.org/abs/2611.41162)<br>[PDF](https://arxiv.org/pdf/2611.41162)<br>`2611.41162` |
 | **Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models**<br><sub>Tianle Chen, Yuwen Tan, Wenqi Wang et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models" src="https://arxiv.org/html/2611.36977v1/pipeline.png"> | [Paper](https://arxiv.org/abs/2611.36977)<br>[PDF](https://arxiv.org/pdf/2611.36977)<br>`2611.36977` |
+| **Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation**<br><sub>Jiayu Li</sub> | arXiv · cs.LG<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.19098)<br>[PDF](https://arxiv.org/pdf/2612.19098)<br>`2612.19098` |
 | **HDMark: Holographic Multi-Bit Model Watermarking for Intellectual Property Protection in Hyperdimensional Computing**<br><sub>Hamed Poursiami, Ahmad Tahmasivand, Farshad Soleiman et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="HDMark: Holographic Multi-Bit Model Watermarking for Intellectual Property Protection in Hyperdimensional Computing" src="https://arxiv.org/html/2611.31781v1/fig4_fpga.png"> | [Paper](https://arxiv.org/abs/2611.31781)<br>[PDF](https://arxiv.org/pdf/2611.31781)<br>`2611.31781` |
 | **DistDNA: Language Model Fingerprinting under Stochastic Decoding**<br><sub>Lifan Hu, Qian Yu, Zhaomin Wu et al.</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="DistDNA: Language Model Fingerprinting under Stochastic Decoding" src="https://arxiv.org/html/2611.27831v1/main_svm_confusion.png"> | [Paper](https://arxiv.org/abs/2611.27831)<br>[PDF](https://arxiv.org/pdf/2611.27831)<br>`2611.27831` |
 | **UniReFP: Robust Unified Fingerprinting for Vision Models against Cross-Task Repurposing Attacks**<br><sub>Ziye Geng, Guang Yang, Yihang Chen et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="UniReFP: Robust Unified Fingerprinting for Vision Models against Cross-Task Repurposing Attacks" src="https://arxiv.org/html/2611.25555v1/fig_threatmodel.png"> | [Paper](https://arxiv.org/abs/2611.25555)<br>[PDF](https://arxiv.org/pdf/2611.25555)<br>`2611.25555` |
