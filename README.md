@@ -4,13 +4,13 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-17 00:46 CST &nbsp; · &nbsp; **Indexed:** 437 unique papers
+**Last updated:** 2026-12-17 20:30 CST &nbsp; · &nbsp; **Indexed:** 438 unique papers
 
 ## Categories
 
 - [Image and Video Watermarking](#image-and-video-watermarking) · 147 papers
 - [Generative AI Watermarking](#generative-ai-watermarking) · 48 papers
-- [Text and LLM Watermarking](#text-and-llm-watermarking) · 152 papers
+- [Text and LLM Watermarking](#text-and-llm-watermarking) · 153 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 133 papers
 
 ## Today's additions · 2026-12-17
@@ -32,9 +32,9 @@ Papers first indexed during today's update, grouped by category.
 </details>
 
 <details>
-<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking](https://arxiv.org/abs/2612.27116) — 2026-12-16
 
 </details>
 
@@ -266,10 +266,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Text and LLM Watermarking
 
-**152 papers · newest first**
+**153 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking**<br><sub>Yupeng Qiu, Han Fang, Ee-Chien Chang</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.27116)<br>[PDF](https://arxiv.org/pdf/2612.27116)<br>`2612.27116` |
 | **Leaving a Trait With TraitMark: Semantic Post-Hoc Text Watermarking**<br><sub>Janek Bevendorff, Alexandra Kublikova, Henry Plutz et al.</sub> | arXiv · cs.CL<br>**2026** | <img width="400" alt="Leaving a Trait With TraitMark: Semantic Post-Hoc Text Watermarking" src="https://arxiv.org/html/2612.14891v1/score-distribution-ordinary-positional-all-normal-z_score.png"> | [Paper](https://arxiv.org/abs/2612.14891)<br>[PDF](https://arxiv.org/pdf/2612.14891)<br>`2612.14891` |
 | **textGrain: Entropy-Calibrated Watermarking for Language Model Text**<br><sub>Xiang Li, Garrett Wen, Xiaohong Chen et al.</sub> | arXiv · cs.CL<br>**2026** | <img width="400" alt="textGrain: Entropy-Calibrated Watermarking for Language Model Text" src="https://arxiv.org/html/2612.12290v1/parameter-ablation.png"> | [Paper](https://arxiv.org/abs/2612.12290)<br>[PDF](https://arxiv.org/pdf/2612.12290)<br>`2612.12290` |
 | **Multi-Key Multi-Bit LLM Watermark Recovery From Mixed-Source Text**<br><sub>Rui Zhou, Licheng Zhao, Chao Shen et al.</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.09627)<br>[PDF](https://arxiv.org/pdf/2612.09627)<br>`2612.09627` |
