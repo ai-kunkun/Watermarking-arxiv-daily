@@ -4,23 +4,24 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-17 20:30 CST &nbsp; · &nbsp; **Indexed:** 438 unique papers
+**Last updated:** 2026-12-18 20:05 CST &nbsp; · &nbsp; **Indexed:** 443 unique papers
 
 ## Categories
 
-- [Image and Video Watermarking](#image-and-video-watermarking) · 147 papers
+- [Image and Video Watermarking](#image-and-video-watermarking) · 149 papers
 - [Generative AI Watermarking](#generative-ai-watermarking) · 48 papers
-- [Text and LLM Watermarking](#text-and-llm-watermarking) · 153 papers
-- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 133 papers
+- [Text and LLM Watermarking](#text-and-llm-watermarking) · 156 papers
+- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 134 papers
 
-## Today's additions · 2026-12-17
+## Today's additions · 2026-12-18
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 2 new papers</summary>
 
-- No new papers today.
+- [What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins](https://arxiv.org/abs/2612.27927) — 2026-12-17
+- [Post-hoc, Source-agnostic Image Watermarking Robust Against Next-frame Prediction Attack](https://arxiv.org/abs/2612.27719) — 2026-12-17
 
 </details>
 
@@ -32,16 +33,18 @@ Papers first indexed during today's update, grouped by category.
 </details>
 
 <details>
-<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
+<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 3 new papers</summary>
 
-- [PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking](https://arxiv.org/abs/2612.27116) — 2026-12-16
+- [Entropy-Weighted Window Coverage for Auditing Language Model Watermarks](https://arxiv.org/abs/2612.29372) — 2026-12-17
+- [Discourse-Level Watermarking using Rhetorical Structure Theory](https://arxiv.org/abs/2612.28797) — 2026-12-17
+- [KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay](https://arxiv.org/abs/2612.28786) — 2026-12-17
 
 </details>
 
 <details>
-<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 0 new papers</summary>
+<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [Entropy-Weighted Window Coverage for Auditing Language Model Watermarks](https://arxiv.org/abs/2612.29372) — 2026-12-17
 
 </details>
 
@@ -57,10 +60,12 @@ Papers first indexed during today's update, grouped by category.
 
 ## Image and Video Watermarking
 
-**147 papers · newest first**
+**149 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins**<br><sub>Chengguo Zhang, Ping Ping, Zhiying Zhu et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins" src="https://arxiv.org/html/2612.27927v1/introduction.png"> | [Paper](https://arxiv.org/abs/2612.27927)<br>[PDF](https://arxiv.org/pdf/2612.27927)<br>`2612.27927` |
+| **Post-hoc, Source-agnostic Image Watermarking Robust Against Next-frame Prediction Attack**<br><sub>Tin Thein Thwel, Kar Wai Fok, Vrizlynn L. L. Thing</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Post-hoc, Source-agnostic Image Watermarking Robust Against Next-frame Prediction Attack" src="https://arxiv.org/html/2612.27719v1/fig2_cell_survival.png"> | [Paper](https://arxiv.org/abs/2612.27719)<br>[PDF](https://arxiv.org/pdf/2612.27719)<br>`2612.27719` |
 | **EigenMark : Robust and Undetectable Image Watermarking**<br><sub>Syamantak Kumar, Brian Jiang, Noah Golowich et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="EigenMark : Robust and Undetectable Image Watermarking" src="https://arxiv.org/html/2612.19030v1/covariance_structure.png"> | [Paper](https://arxiv.org/abs/2612.19030)<br>[PDF](https://arxiv.org/pdf/2612.19030)<br>`2612.19030` |
 | **Response Variation and Quality-Constrained Recovery in a Deployed Image-Watermark Verification Workflow**<br><sub>Yang Peng, Tianyu Zhang, Shunquan Tan</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Response Variation and Quality-Constrained Recovery in a Deployed Image-Watermark Verification Workflow" src="https://arxiv.org/html/2612.08510v1/source02251.png"> | [Paper](https://arxiv.org/abs/2612.08510)<br>[PDF](https://arxiv.org/pdf/2612.08510)<br>`2612.08510` |
 | **Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation**<br><sub>Yu-Feng Chen, Wei-Han Chen, Chun-Shien Lu et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation" src="https://arxiv.org/html/2612.05475v1/teaser_TRAIL2.png"> | [Paper](https://arxiv.org/abs/2612.05475)<br>[PDF](https://arxiv.org/pdf/2612.05475)<br>`2612.05475` |
@@ -266,10 +271,13 @@ Papers first indexed during today's update, grouped by category.
 
 ## Text and LLM Watermarking
 
-**153 papers · newest first**
+**156 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Entropy-Weighted Window Coverage for Auditing Language Model Watermarks**<br><sub>Jun Yang</sub> | arXiv · cs.CL<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.29372)<br>[PDF](https://arxiv.org/pdf/2612.29372)<br>`2612.29372` |
+| **Discourse-Level Watermarking using Rhetorical Structure Theory**<br><sub>Charlie McMichael, Dmitri Roussinov, Serge Sharoff</sub> | Proceedings of the 8th International Conference on Natural Language Processing (ICNLP), IEEE, 2026, pp. 291-298<br>**2026** | <img width="400" alt="Discourse-Level Watermarking using Rhetorical Structure Theory" src="https://arxiv.org/html/2612.28797v1/images/flowChartEmbedd.png"> | [Paper](https://arxiv.org/abs/2612.28797)<br>[PDF](https://arxiv.org/pdf/2612.28797)<br>`2612.28797` |
+| **KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay**<br><sub>FeiYu Wu, Xu Zheng, YiMing Dai et al.</sub> | arXiv · cs.AI<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.28786)<br>[PDF](https://arxiv.org/pdf/2612.28786)<br>`2612.28786` |
 | **PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking**<br><sub>Yupeng Qiu, Han Fang, Ee-Chien Chang</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.27116)<br>[PDF](https://arxiv.org/pdf/2612.27116)<br>`2612.27116` |
 | **Leaving a Trait With TraitMark: Semantic Post-Hoc Text Watermarking**<br><sub>Janek Bevendorff, Alexandra Kublikova, Henry Plutz et al.</sub> | arXiv · cs.CL<br>**2026** | <img width="400" alt="Leaving a Trait With TraitMark: Semantic Post-Hoc Text Watermarking" src="https://arxiv.org/html/2612.14891v1/score-distribution-ordinary-positional-all-normal-z_score.png"> | [Paper](https://arxiv.org/abs/2612.14891)<br>[PDF](https://arxiv.org/pdf/2612.14891)<br>`2612.14891` |
 | **textGrain: Entropy-Calibrated Watermarking for Language Model Text**<br><sub>Xiang Li, Garrett Wen, Xiaohong Chen et al.</sub> | arXiv · cs.CL<br>**2026** | <img width="400" alt="textGrain: Entropy-Calibrated Watermarking for Language Model Text" src="https://arxiv.org/html/2612.12290v1/parameter-ablation.png"> | [Paper](https://arxiv.org/abs/2612.12290)<br>[PDF](https://arxiv.org/pdf/2612.12290)<br>`2612.12290` |
@@ -426,10 +434,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Model Ownership and Fingerprinting
 
-**133 papers · newest first**
+**134 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Entropy-Weighted Window Coverage for Auditing Language Model Watermarks**<br><sub>Jun Yang</sub> | arXiv · cs.CL<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.29372)<br>[PDF](https://arxiv.org/pdf/2612.29372)<br>`2612.29372` |
 | **Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes**<br><sub>Fu Li</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes" src="https://arxiv.org/html/2612.11863v1/figures/03_group_and_total_spectra.png"> | [Paper](https://arxiv.org/abs/2612.11863)<br>[PDF](https://arxiv.org/pdf/2612.11863)<br>`2612.11863` |
 | **Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models**<br><sub>Yaopeng Wang, Huiyu Xu, Zhibo Wang et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models" src="https://arxiv.org/html/2612.09348v1/Introduction.png"> | [Paper](https://arxiv.org/abs/2612.09348)<br>[PDF](https://arxiv.org/pdf/2612.09348)<br>`2612.09348` |
 | **From Textual Outputs to Probabilistic Signatures: Robust Black-Box Model Ownership Verification**<br><sub>Xiaokun Yang, Jian Liang, Anda Cheng et al.</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="From Textual Outputs to Probabilistic Signatures: Robust Black-Box Model Ownership Verification" src="https://arxiv.org/html/2611.41162v1/illustration.png"> | [Paper](https://arxiv.org/abs/2611.41162)<br>[PDF](https://arxiv.org/pdf/2611.41162)<br>`2611.41162` |

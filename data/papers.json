@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-17T12:30:52.273582+00:00",
+    "last_updated": "2026-12-18T12:05:52.373012+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -4131,6 +4131,46 @@
         "published": "2026-12-11",
         "title": "EigenMark : Robust and Undetectable Image Watermarking",
         "updated": "2026-12-11"
+      },
+      "2612.27719": {
+        "abs_url": "https://arxiv.org/abs/2612.27719",
+        "abstract": "With the prominence of AI, existing image watermarking techniques fail to defend against removal attacks powered by deep generative models, which undermines proof of content ownership. The recent Next Frame Prediction Attack (NFPA) defeats state of-the-art imperceptible watermarking schemes previously considered robust. NFPA regenerates the image through an adversarial latent warp, which removes the watermark while preserving visual quality. To defend against NFPA attack, we propose a post-hoc, source-agnostic, multi-bit watermarking system. Our proposed system uses a frozen latent diffusion model as a defender-controlled codec: the input image is inverted to its noise-state latent, and an error-correction-coded payload is written into the Fourier magnitude of one latent channel, leaving the phase spectrum untouched. Spatial translation leaves the magnitude spectrum invariant, so the adversarial warp cannot displace the payload. At extraction, a null-calibrated zero-bit gate precedes payload decoding at a 1% false-positive rate. We evaluate on six image sources: four generative models (Stable Diffusion 2.1, SDXL, Flux.1, PixArt) and two real-image datasets (MS-COCO, FFHQ). After NFPA, the proposed system achieves a true positive rate of 0.900 to 0.997 at a 1% false positive rate across the six image sources, while ZoDiac reaches 0.014 to 0.088 and VINE-R 0.002 to 0.038 under the same attack. The embedded 16-bit payload is recovered exactly on 0.860 to 0.992 of the images across the six sources. The proposed system also withstands standard distortions, from JPEG compression and noise to rotation and cropping.",
+        "arxiv_id": "2612.27719",
+        "authors": [
+          "Tin Thein Thwel",
+          "Kar Wai Fok",
+          "Vrizlynn L. L. Thing"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-18",
+        "introduction_image": "https://arxiv.org/html/2612.27719v1/fig2_cell_survival.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.27719",
+        "primary_category": "cs.CR",
+        "published": "2026-12-17",
+        "title": "Post-hoc, Source-agnostic Image Watermarking Robust Against Next-frame Prediction Attack",
+        "updated": "2026-12-17"
+      },
+      "2612.27927": {
+        "abs_url": "https://arxiv.org/abs/2612.27927",
+        "abstract": "Advances in generative models have driven increasing industry adoption of post-hoc robust image watermarking. Existing methods typically learn robustness through end-to-end training with noise layers. Despite its effectiveness, this paradigm faces three challenges that constrain further progress: deficiency of generalization, lack of interpretability, and neglect of vulnerable bits. To address these challenges, we propose a margin-guided watermarking method. First, we formulate bit decoding as binary classification and selectively reinforce weak bits near decision boundaries, improving robustness to unseen attacks without relying on predefined noise layers. Second, we relate bit-wise margins to decoding stability and theoretically explain when reinforcement improves these margins, providing an interpretable account of watermark robustness. Third, we reinforce the least reliable bits to improve message recovery and prioritize message accuracy over average bit accuracy, emphasizing the practical need for exact identifier recovery. Experiments on three diverse datasets demonstrate strong message-level robustness with a 256-bit effective watermark length under unseen valuemetric and geometric attacks, highlighting generalization without noise-layer training. Moreover, our margin-guided principle improves seven widely used watermarking baselines without retraining their models, demonstrating its transferability. Beyond robustness, our training-free method requires neither pretrained checkpoints nor GPU acceleration, facilitating practical edge deployment. Code is available at https://github.com/charles335cs/WaterMargin",
+        "arxiv_id": "2612.27927",
+        "authors": [
+          "Chengguo Zhang",
+          "Ping Ping",
+          "Zhiying Zhu",
+          "Ke Xu",
+          "Laijin Meng"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-18",
+        "introduction_image": "https://arxiv.org/html/2612.27927v1/introduction.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.27927",
+        "primary_category": "cs.CV",
+        "published": "2026-12-17",
+        "title": "What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins",
+        "updated": "2026-12-17"
       }
     },
     "Model Ownership and Fingerprinting": {
@@ -6938,6 +6978,23 @@
         "published": "2026-11-25",
         "title": "Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation",
         "updated": "2026-11-25"
+      },
+      "2612.29372": {
+        "abs_url": "https://arxiv.org/abs/2612.29372",
+        "abstract": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's textGrain scale their watermark target with next-token uncertainty (entropy) while preserving the key-averaged distribution. Black-box robustness auditing asks whether replacing a bounded budget of words, without the generator, its tokenizer, the key, or detector queries, leaves a passage undetected ($p \\ge α$) while seeking to preserve meaning. Existing selectors include methods ranking words by token surprisal (the negative log-probability of the sampled token, which can be large even when entropy is small) and methods counting affected windows equally. We introduce Cascaded Window-Entropy Cover (CWEC). Because replacing one token can alter keyed lookups across up to $L+1$ positions, CWEC uses a small cross-family proxy model to estimate entropy and surprisal, greedily selects words maximizing newly covered proxy entropy minus a first-token surprisal penalty (discouraging edits to rare content words), and replaces them via an infilling model. Across 450 textGrain passages from three model families, a 20% word-selection budget leaves 75.1% undetected at $α=0.01$ with CWEC, versus 39.3% for random selection, 52.4% for surprisal-based selection, and 63.3% for unweighted window coverage at similar context-pair survival. Greedy CWEC closely matches the exact proxy optimum, retains higher embedding similarity than per-word entropy and surprisal baselines and unweighted coverage (while raising perplexity), and beats per-word baselines on green-list KGW and Gumbel-max watermarks on Mistral-7B.",
+        "arxiv_id": "2612.29372",
+        "authors": [
+          "Jun Yang"
+        ],
+        "comment": "27 pages, 4 figures, 8 tables",
+        "first_seen": "2026-12-18",
+        "introduction_image": null,
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.29372",
+        "primary_category": "cs.CL",
+        "published": "2026-12-17",
+        "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+        "updated": "2026-12-17"
       }
     },
     "Text and LLM Watermarking": {
@@ -9400,7 +9457,7 @@
       },
       "2609.26651": {
         "abs_url": "https://arxiv.org/abs/2609.26651",
-        "abstract": "This paper studies adaptive experimental design for multiple testing, where an experimenter sequentially chooses which hypothesis to sample. We propose the e-value-based posterior sampling (e-PS) procedure, which uses the empirical average of log e-value increments to guide randomized sampling and applies e-BH to construct rejection sets. Under conditionally valid e-value increments, the procedure controls the false discovery rate at arbitrary stopping times and produces nested rejection sets. We establish high-probability bounds on the number of samples needed to discover all nonnull hypotheses in terms of the growth and concentration of the underlying e-processes. We specialize these bounds to simple-versus-simple, composite-versus-simple, and simple-versus-composite testing. Simulations and experiments using joke ratings and watermarked text illustrate the procedure's power under limited sampling budgets.",
+        "abstract": "This paper studies adaptive experimental design for multiple testing, where an experimenter sequentially chooses which hypothesis to sample. We propose the e-value-based posterior sampling (e-PS) procedure, which uses the empirical average of log e-value increments to guide randomized sampling and applies e-BH to construct rejection sets. Under conditionally valid e-value increments, the procedure controls the false discovery rate at arbitrary stopping times and produces nested rejection sets. We establish high-probability bounds on the number of samples needed to discover all nonnull hypotheses in terms of the growth and concentration of the underlying e-processes. We specialize these bounds to simple-versus-simple, composite-versus-simple, and simple-versus-composite testing. Simulations and experiments using crowdsourced galaxy classification, joke ratings and watermarked text illustrate the procedure's power under limited sampling budgets.",
         "arxiv_id": "2609.26651",
         "authors": [
           "Zhanran Lin",
@@ -9416,7 +9473,7 @@
         "primary_category": "stat.ME",
         "published": "2026-09-22",
         "title": "Sample-Efficient Multiple Testing with Adaptive Data Collection",
-        "updated": "2026-09-22"
+        "updated": "2026-12-17"
       },
       "2609.32678": {
         "abs_url": "https://arxiv.org/abs/2609.32678",
@@ -10140,6 +10197,63 @@
         "published": "2026-12-16",
         "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
         "updated": "2026-12-16"
+      },
+      "2612.28786": {
+        "abs_url": "https://arxiv.org/abs/2612.28786",
+        "abstract": "Multi-bit LLM watermarking and linguistic steganography rely on sampler hooks that vanish when open-weight checkpoints ship as plain parameters. Prior weight-internalized methods embed zero-bit fingerprints or per-token vocabulary buckets that fail blind gating, hurt reasoning, break under edits, and trigger neural classifiers. We present KeySpec, a dual-key covert channel compiled into plain FP16/BF16 weights with zero hooks. KeySpec separates sender authorization ($κ_{\\mathrm{tx}}$) from blind spectral decoding ($κ_{\\mathrm{rx}}$), freezes middle-layer MLPs as a parameter-parsimonious partition, and trains rank-8 middle attention to relay Reed-Solomon-coded Hadamard symbols across 636 tokens under smooth entropy gating. With one frozen [BOS] proxy and no prompt access, KeySpec on Qwen2.5-7B reaches 87.3% gated 20-bit recovery (97.1% ZH, 65.2% EN; macro 81.2%; 0/250 FPR), matches short-answer base accuracy with a minor long-cover fluency drop ($Δ_{\\mathrm{fl}} = -0.150$), keeps black-box wardens near chance (0.52-0.53 AUC), and retains 85.0% in 4-bit NF4. Trading 636-token spreading against 20-60-token prefix coding sustains 60.0%-76.7% paraphrased and prefix-cropped recovery where converged bucket baselines fail gating and GSM8K; cross-family (Llama-3.1-8B, Gemma-2-9B) and 3B-14B audits reach 0.575 Tier-3 AUC (30.7% blind / 41.3% oracle) while documenting weight-diff, white-box, and SFT limits.",
+        "arxiv_id": "2612.28786",
+        "authors": [
+          "FeiYu Wu",
+          "Xu Zheng",
+          "YiMing Dai",
+          "Zhuocheng Wang",
+          "Hui Li"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-18",
+        "introduction_image": null,
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.28786",
+        "primary_category": "cs.AI",
+        "published": "2026-12-17",
+        "title": "KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay",
+        "updated": "2026-12-17"
+      },
+      "2612.28797": {
+        "abs_url": "https://arxiv.org/abs/2612.28797",
+        "abstract": "Large language model (LLM) generated text is increasingly difficult to distinguish from human writing. However, many existing text watermarking schemes remain vulnerable to paraphrasing and other meaning-preserving transformations. To address this limitation, we propose, to the best of our knowledge, the first discourse-level watermarking framework grounded in Rhetorical Structure Theory (RST). Rather than relying on lexical choices, our approach exploits rhetorical relations and their hierarchical organisation as a carrier of watermarking signals. We realise the approach as a prompt-based, black-box pipeline that requires no access to model internals and can be applied to off-the-shelf LLMs. We evaluate its effectiveness and robustness across multiple datasets and text generation settings. Experimental results demonstrate competitive detection performance prior to paraphrasing, with true positive rates of 97-99% at a false positive rate of 1%. Compared with PostMark, a strong black-box watermarking baseline, our approach improves robustness to paraphrasing by approximately 15 percentage points overall and 18 percentage points on the OpenGen dataset, without materially degrading output quality. These findings identify discourse structure as a promising and largely unexplored dimension of text watermarking, opening new opportunities for reliable provenance verification of LLM-generated content in settings where rewriting is expected.",
+        "arxiv_id": "2612.28797",
+        "authors": [
+          "Charlie McMichael",
+          "Dmitri Roussinov",
+          "Serge Sharoff"
+        ],
+        "comment": "Published at ICNLP 2026. Author manuscript",
+        "first_seen": "2026-12-18",
+        "introduction_image": "https://arxiv.org/html/2612.28797v1/images/flowChartEmbedd.png",
+        "journal_reference": "Proceedings of the 8th International Conference on Natural Language Processing (ICNLP), IEEE, 2026, pp. 291-298",
+        "pdf_url": "https://arxiv.org/pdf/2612.28797",
+        "primary_category": "cs.AI",
+        "published": "2026-12-17",
+        "title": "Discourse-Level Watermarking using Rhetorical Structure Theory",
+        "updated": "2026-12-17"
+      },
+      "2612.29372": {
+        "abs_url": "https://arxiv.org/abs/2612.29372",
+        "abstract": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's textGrain scale their watermark target with next-token uncertainty (entropy) while preserving the key-averaged distribution. Black-box robustness auditing asks whether replacing a bounded budget of words, without the generator, its tokenizer, the key, or detector queries, leaves a passage undetected ($p \\ge α$) while seeking to preserve meaning. Existing selectors include methods ranking words by token surprisal (the negative log-probability of the sampled token, which can be large even when entropy is small) and methods counting affected windows equally. We introduce Cascaded Window-Entropy Cover (CWEC). Because replacing one token can alter keyed lookups across up to $L+1$ positions, CWEC uses a small cross-family proxy model to estimate entropy and surprisal, greedily selects words maximizing newly covered proxy entropy minus a first-token surprisal penalty (discouraging edits to rare content words), and replaces them via an infilling model. Across 450 textGrain passages from three model families, a 20% word-selection budget leaves 75.1% undetected at $α=0.01$ with CWEC, versus 39.3% for random selection, 52.4% for surprisal-based selection, and 63.3% for unweighted window coverage at similar context-pair survival. Greedy CWEC closely matches the exact proxy optimum, retains higher embedding similarity than per-word entropy and surprisal baselines and unweighted coverage (while raising perplexity), and beats per-word baselines on green-list KGW and Gumbel-max watermarks on Mistral-7B.",
+        "arxiv_id": "2612.29372",
+        "authors": [
+          "Jun Yang"
+        ],
+        "comment": "27 pages, 4 figures, 8 tables",
+        "first_seen": "2026-12-18",
+        "introduction_image": null,
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.29372",
+        "primary_category": "cs.CL",
+        "published": "2026-12-17",
+        "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+        "updated": "2026-12-17"
       }
     }
   }
