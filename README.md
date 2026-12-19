@@ -4,7 +4,7 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-18 20:05 CST &nbsp; · &nbsp; **Indexed:** 443 unique papers
+**Last updated:** 2026-12-19 19:35 CST &nbsp; · &nbsp; **Indexed:** 443 unique papers
 
 ## Categories
 
@@ -13,15 +13,14 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 - [Text and LLM Watermarking](#text-and-llm-watermarking) · 156 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 134 papers
 
-## Today's additions · 2026-12-18
+## Today's additions · 2026-12-19
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 2 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
 
-- [What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins](https://arxiv.org/abs/2612.27927) — 2026-12-17
-- [Post-hoc, Source-agnostic Image Watermarking Robust Against Next-frame Prediction Attack](https://arxiv.org/abs/2612.27719) — 2026-12-17
+- No new papers today.
 
 </details>
 
@@ -33,18 +32,16 @@ Papers first indexed during today's update, grouped by category.
 </details>
 
 <details>
-<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 3 new papers</summary>
+<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 0 new papers</summary>
 
-- [Entropy-Weighted Window Coverage for Auditing Language Model Watermarks](https://arxiv.org/abs/2612.29372) — 2026-12-17
-- [Discourse-Level Watermarking using Rhetorical Structure Theory](https://arxiv.org/abs/2612.28797) — 2026-12-17
-- [KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay](https://arxiv.org/abs/2612.28786) — 2026-12-17
+- No new papers today.
 
 </details>
 
 <details>
-<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 1 new papers</summary>
+<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 0 new papers</summary>
 
-- [Entropy-Weighted Window Coverage for Auditing Language Model Watermarks](https://arxiv.org/abs/2612.29372) — 2026-12-17
+- No new papers today.
 
 </details>
 
