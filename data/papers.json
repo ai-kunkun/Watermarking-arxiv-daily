@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-20T11:43:41.292072+00:00",
+    "last_updated": "2026-12-21T14:27:29.323253+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -10254,6 +10254,24 @@
         "published": "2026-12-17",
         "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
         "updated": "2026-12-17"
+      },
+      "2612.29805": {
+        "abs_url": "https://arxiv.org/abs/2612.29805",
+        "abstract": "Schools may use a detector to flag writing as AI-generated. Text watermarks promise that honest writing is almost never flagged. We audit seven shipped decision rules from four public sources on text written before AI chatbots: U.S. school essays by English learners and their classmates, and accepted programming-contest submissions. We also generate watermarked text for the same tasks. Rules that count repeated token pairs flag honest text well above their own reference rates; the Transformers rule flags about one program in fifty and one essay in a hundred, against a nominal one in seven hundred. Except under SynthID, the excess rises with repetition. We find no excess for English learners relative to classmates. We find three release defects: an ineffective de-duplication switch that was later fixed but remains off by default, a seeding function that maps many 4-grams to one seed, and a cutoff that ignores length. At the nominal level, corrected tests remove most of the excess at little cost on clean essays. With our small generators, no rule catches more than half of clean watermarked programs.",
+        "arxiv_id": "2612.29805",
+        "authors": [
+          "Ye Ye",
+          "Weicheng Wang"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-21",
+        "introduction_image": null,
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.29805",
+        "primary_category": "cs.AI",
+        "published": "2026-12-18",
+        "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
+        "updated": "2026-12-18"
       }
     }
   }

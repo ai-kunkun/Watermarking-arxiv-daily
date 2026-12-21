@@ -4,16 +4,16 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-20 19:43 CST &nbsp; · &nbsp; **Indexed:** 443 unique papers
+**Last updated:** 2026-12-21 22:27 CST &nbsp; · &nbsp; **Indexed:** 444 unique papers
 
 ## Categories
 
 - [Image and Video Watermarking](#image-and-video-watermarking) · 149 papers
 - [Generative AI Watermarking](#generative-ai-watermarking) · 48 papers
-- [Text and LLM Watermarking](#text-and-llm-watermarking) · 156 papers
+- [Text and LLM Watermarking](#text-and-llm-watermarking) · 157 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 134 papers
 
-## Today's additions · 2026-12-20
+## Today's additions · 2026-12-21
 
 Papers first indexed during today's update, grouped by category.
 
@@ -32,9 +32,9 @@ Papers first indexed during today's update, grouped by category.
 </details>
 
 <details>
-<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code](https://arxiv.org/abs/2612.29805) — 2026-12-18
 
 </details>
 
@@ -268,10 +268,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Text and LLM Watermarking
 
-**156 papers · newest first**
+**157 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code**<br><sub>Ye Ye, Weicheng Wang</sub> | arXiv · cs.AI<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.29805)<br>[PDF](https://arxiv.org/pdf/2612.29805)<br>`2612.29805` |
 | **Entropy-Weighted Window Coverage for Auditing Language Model Watermarks**<br><sub>Jun Yang</sub> | arXiv · cs.CL<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.29372)<br>[PDF](https://arxiv.org/pdf/2612.29372)<br>`2612.29372` |
 | **Discourse-Level Watermarking using Rhetorical Structure Theory**<br><sub>Charlie McMichael, Dmitri Roussinov, Serge Sharoff</sub> | Proceedings of the 8th International Conference on Natural Language Processing (ICNLP), IEEE, 2026, pp. 291-298<br>**2026** | <img width="400" alt="Discourse-Level Watermarking using Rhetorical Structure Theory" src="https://arxiv.org/html/2612.28797v1/images/flowChartEmbedd.png"> | [Paper](https://arxiv.org/abs/2612.28797)<br>[PDF](https://arxiv.org/pdf/2612.28797)<br>`2612.28797` |
 | **KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay**<br><sub>FeiYu Wu, Xu Zheng, YiMing Dai et al.</sub> | arXiv · cs.AI<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.28786)<br>[PDF](https://arxiv.org/pdf/2612.28786)<br>`2612.28786` |
