@@ -4,44 +4,47 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-21 22:27 CST &nbsp; · &nbsp; **Indexed:** 444 unique papers
+**Last updated:** 2026-12-22 21:36 CST &nbsp; · &nbsp; **Indexed:** 450 unique papers
 
 ## Categories
 
-- [Image and Video Watermarking](#image-and-video-watermarking) · 149 papers
-- [Generative AI Watermarking](#generative-ai-watermarking) · 48 papers
-- [Text and LLM Watermarking](#text-and-llm-watermarking) · 157 papers
-- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 134 papers
+- [Image and Video Watermarking](#image-and-video-watermarking) · 152 papers
+- [Generative AI Watermarking](#generative-ai-watermarking) · 49 papers
+- [Text and LLM Watermarking](#text-and-llm-watermarking) · 159 papers
+- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 135 papers
 
-## Today's additions · 2026-12-21
+## Today's additions · 2026-12-22
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 3 new papers</summary>
 
-- No new papers today.
-
-</details>
-
-<details>
-<summary><b><a href="#generative-ai-watermarking">Generative AI Watermarking</a></b> · 0 new papers</summary>
-
-- No new papers today.
+- [DynaSeal: Robust Video Watermarking for Dynamic Partial Screen-Shooting](https://arxiv.org/abs/2612.32472) — 2026-12-15
+- [SafeSpike: Watermarking for Unified Spike Image Provenance](https://arxiv.org/abs/2612.32447) — 2026-12-14
+- [QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck](https://arxiv.org/abs/2612.31606) — 2026-11-05
 
 </details>
 
 <details>
-<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
+<summary><b><a href="#generative-ai-watermarking">Generative AI Watermarking</a></b> · 1 new papers</summary>
 
-- [Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code](https://arxiv.org/abs/2612.29805) — 2026-12-18
+- [QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck](https://arxiv.org/abs/2612.31606) — 2026-11-05
 
 </details>
 
 <details>
-<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 0 new papers</summary>
+<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 2 new papers</summary>
 
-- No new papers today.
+- [Signals and Limits of Black-Box Text Watermark Detection](https://arxiv.org/abs/2612.35509) — 2026-12-21
+- ["It's MY writing": Making Sense of the Claude Watermark Controversy](https://arxiv.org/abs/2612.31753) — 2026-12-18
+
+</details>
+
+<details>
+<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 1 new papers</summary>
+
+- [What Does the Latent Space of a Weight-Space Foundation Model Support?](https://arxiv.org/abs/2612.32780) — 2026-12-20
 
 </details>
 
@@ -57,12 +60,14 @@ Papers first indexed during today's update, grouped by category.
 
 ## Image and Video Watermarking
 
-**149 papers · newest first**
+**152 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
 | **What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins**<br><sub>Chengguo Zhang, Ping Ping, Zhiying Zhu et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins" src="https://arxiv.org/html/2612.27927v1/introduction.png"> | [Paper](https://arxiv.org/abs/2612.27927)<br>[PDF](https://arxiv.org/pdf/2612.27927)<br>`2612.27927` |
 | **Post-hoc, Source-agnostic Image Watermarking Robust Against Next-frame Prediction Attack**<br><sub>Tin Thein Thwel, Kar Wai Fok, Vrizlynn L. L. Thing</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Post-hoc, Source-agnostic Image Watermarking Robust Against Next-frame Prediction Attack" src="https://arxiv.org/html/2612.27719v1/fig2_cell_survival.png"> | [Paper](https://arxiv.org/abs/2612.27719)<br>[PDF](https://arxiv.org/pdf/2612.27719)<br>`2612.27719` |
+| **DynaSeal: Robust Video Watermarking for Dynamic Partial Screen-Shooting**<br><sub>Wanjing He, Jinchang Xu, Fangyuan Zhao et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="DynaSeal: Robust Video Watermarking for Dynamic Partial Screen-Shooting" src="https://arxiv.org/html/2612.32472v1/teaser.png"> | [Paper](https://arxiv.org/abs/2612.32472)<br>[PDF](https://arxiv.org/pdf/2612.32472)<br>`2612.32472` |
+| **SafeSpike: Watermarking for Unified Spike Image Provenance**<br><sub>Rui Ma, Fangyuan Zhao, Peidong Jia et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="SafeSpike: Watermarking for Unified Spike Image Provenance" src="https://arxiv.org/html/2612.32447v1/threat_model.png"> | [Paper](https://arxiv.org/abs/2612.32447)<br>[PDF](https://arxiv.org/pdf/2612.32447)<br>`2612.32447` |
 | **EigenMark : Robust and Undetectable Image Watermarking**<br><sub>Syamantak Kumar, Brian Jiang, Noah Golowich et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="EigenMark : Robust and Undetectable Image Watermarking" src="https://arxiv.org/html/2612.19030v1/covariance_structure.png"> | [Paper](https://arxiv.org/abs/2612.19030)<br>[PDF](https://arxiv.org/pdf/2612.19030)<br>`2612.19030` |
 | **Response Variation and Quality-Constrained Recovery in a Deployed Image-Watermark Verification Workflow**<br><sub>Yang Peng, Tianyu Zhang, Shunquan Tan</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Response Variation and Quality-Constrained Recovery in a Deployed Image-Watermark Verification Workflow" src="https://arxiv.org/html/2612.08510v1/source02251.png"> | [Paper](https://arxiv.org/abs/2612.08510)<br>[PDF](https://arxiv.org/pdf/2612.08510)<br>`2612.08510` |
 | **Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation**<br><sub>Yu-Feng Chen, Wei-Han Chen, Chun-Shien Lu et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation" src="https://arxiv.org/html/2612.05475v1/teaser_TRAIL2.png"> | [Paper](https://arxiv.org/abs/2612.05475)<br>[PDF](https://arxiv.org/pdf/2612.05475)<br>`2612.05475` |
@@ -74,6 +79,7 @@ Papers first indexed during today's update, grouped by category.
 | **Adaptable Watermarking: Transforming Image Watermarking Models via Lightweight Adapters**<br><sub>Mehrdad Saberi, Vishal Asnani, Shruti Agarwal et al.</sub> | WACV 2027<br>**2027** | <img width="400" alt="Adaptable Watermarking: Transforming Image Watermarking Models via Lightweight Adapters" src="https://arxiv.org/html/2611.18363v1/method_overview_v2.png"> | [Paper](https://arxiv.org/abs/2611.18363)<br>[PDF](https://arxiv.org/pdf/2611.18363)<br>`2611.18363` |
 | **ReliaGuard: Reconstruction-Aware Watermarking for Source Attribution and Blind Edit Localization**<br><sub>Hailong Wang, Wuzheng Tan, Zixin Zhang et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="ReliaGuard: Reconstruction-Aware Watermarking for Source Attribution and Blind Edit Localization" src="https://arxiv.org/html/2611.16368v3/pipeline_EN.png"> | [Paper](https://arxiv.org/abs/2611.16368)<br>[PDF](https://arxiv.org/pdf/2611.16368)<br>`2611.16368` |
 | **Ultrasound-Assisted Biometric Watermarking Against Face Video Deepfakes**<br><sub>Guodong Liu, Lei Wang, Dongxu Liu et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Ultrasound-Assisted Biometric Watermarking Against Face Video Deepfakes" src="https://arxiv.org/html/2611.11800v1/samples/fig/UltraGuard3.png"> | [Paper](https://arxiv.org/abs/2611.11800)<br>[PDF](https://arxiv.org/pdf/2611.11800)<br>`2611.11800` |
+| **QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck**<br><sub>Nidhi Soni, Richa Singh, Mayank Vatsa</sub> | arXiv · cs.ET<br>**2026** | <img width="400" alt="QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck" src="https://arxiv.org/html/2612.31606v1/Images/QHDM_fig.png"> | [Paper](https://arxiv.org/abs/2612.31606)<br>[PDF](https://arxiv.org/pdf/2612.31606)<br>`2612.31606` |
 | **Attack-Resilient Multi-Bit Image Watermarking Framework via Latent Coordinate Sign Clamping**<br><sub>Marjan Beheshti, Ronghua Xu</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Attack-Resilient Multi-Bit Image Watermarking Framework via Latent Coordinate Sign Clamping" src="https://arxiv.org/html/2610.40204v1/fig1_concept_design.png"> | [Paper](https://arxiv.org/abs/2610.40204)<br>[PDF](https://arxiv.org/pdf/2610.40204)<br>`2610.40204` |
 | **Support-guided OOD Removal with Diffusion**<br><sub>Alireza Kheirandish, Sara Fridovich-Keil</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Support-guided OOD Removal with Diffusion" src="https://arxiv.org/html/2610.33194v1/figs/fig_teaser_notitles_per3_fresh_nocifar_drop6_a2w1p7_tight.png"> | [Paper](https://arxiv.org/abs/2610.33194)<br>[PDF](https://arxiv.org/pdf/2610.33194)<br>`2610.33194` |
 | **FiLM-CAM: Keyed Feature Modulation for Conditional-Access Watermarking**<br><sub>Yash Kulthe, Shruti Agarwal, Vishal Asnani et al.</sub> | NeurIPS 2026<br>**2026** | <img width="400" alt="FiLM-CAM: Keyed Feature Modulation for Conditional-Access Watermarking" src="https://arxiv.org/html/2610.30347v1/images/method_plus_cam_improvedv2.png"> | [Paper](https://arxiv.org/abs/2610.30347)<br>[PDF](https://arxiv.org/pdf/2610.30347)<br>`2610.30347` |
@@ -213,12 +219,13 @@ Papers first indexed during today's update, grouped by category.
 
 ## Generative AI Watermarking
 
-**48 papers · newest first**
+**49 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
 | **Native Evasion Is Not Removal: Recovery-Aware Evaluation and Pathway-Restricted Regeneration for Latent Watermarks**<br><sub>Hon Ming Yam, Chun Pong Lau</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Native Evasion Is Not Removal: Recovery-Aware Evaluation and Pathway-Restricted Regeneration for Latent Watermarks" src="https://arxiv.org/html/2612.05397v1/fig1_teaser.png"> | [Paper](https://arxiv.org/abs/2612.05397)<br>[PDF](https://arxiv.org/pdf/2612.05397)<br>`2612.05397` |
 | **Towards Computational Robustness of Latent Diffusion Watermarking Against Removal Attacks with Adaptive Detector Access**<br><sub>De Zhang Lee, Ee-Chien Chang</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.01318)<br>[PDF](https://arxiv.org/pdf/2612.01318)<br>`2612.01318` |
+| **QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck**<br><sub>Nidhi Soni, Richa Singh, Mayank Vatsa</sub> | arXiv · cs.ET<br>**2026** | <img width="400" alt="QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck" src="https://arxiv.org/html/2612.31606v1/Images/QHDM_fig.png"> | [Paper](https://arxiv.org/abs/2612.31606)<br>[PDF](https://arxiv.org/pdf/2612.31606)<br>`2612.31606` |
 | **Provably Secure Diffusion Watermarking Against Removal Adversaries with Batched Detector Access**<br><sub>De Zhang Lee, Ee-Chien Chang</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Provably Secure Diffusion Watermarking Against Removal Adversaries with Batched Detector Access" src="https://arxiv.org/html/2610.39189v1/img/sd21_appendix/upscaled_image_5.png"> | [Paper](https://arxiv.org/abs/2610.39189)<br>[PDF](https://arxiv.org/pdf/2610.39189)<br>`2610.39189` |
 | **CLaW: Codec-Guided Adaptive Latent Watermarking for Traceable Diffusion Image Generation**<br><sub>Huangchao Song, Lingyun Yu, Cong Li et al.</sub> | NeurIPS 2026<br>**2026** | <img width="400" alt="CLaW: Codec-Guided Adaptive Latent Watermarking for Traceable Diffusion Image Generation" src="https://arxiv.org/html/2610.39160v1/fig1_user-trace-scenery.png"> | [Paper](https://arxiv.org/abs/2610.39160)<br>[PDF](https://arxiv.org/pdf/2610.39160)<br>`2610.39160` |
 | **SAMP: Self-Adaptive Margin Prioritization For Robust Diffusion Watermarking**<br><sub>Yuhao Xue, Jiuan Zhou, Yu Cheng et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="SAMP: Self-Adaptive Margin Prioritization For Robust Diffusion Watermarking" src="https://arxiv.org/html/2611.00069v1/framework.png"> | [Paper](https://arxiv.org/abs/2611.00069)<br>[PDF](https://arxiv.org/pdf/2611.00069)<br>`2611.00069` |
@@ -268,10 +275,12 @@ Papers first indexed during today's update, grouped by category.
 
 ## Text and LLM Watermarking
 
-**157 papers · newest first**
+**159 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Signals and Limits of Black-Box Text Watermark Detection**<br><sub>Haonan Huang</sub> | arXiv · cs.CL<br>**2026** | <img width="400" alt="Signals and Limits of Black-Box Text Watermark Detection" src="https://arxiv.org/html/2612.35509v1/stripe.png"> | [Paper](https://arxiv.org/abs/2612.35509)<br>[PDF](https://arxiv.org/pdf/2612.35509)<br>`2612.35509` |
+| **"It's MY writing": Making Sense of the Claude Watermark Controversy**<br><sub>Huiqian Lai, Runze Ding</sub> | ACM CHI 2027<br>**2027** | <img width="400" alt="&quot;It&#x27;s MY writing&quot;: Making Sense of the Claude Watermark Controversy" src="https://arxiv.org/html/2612.31753v1/figures/teaser_invisible_watermark.png"> | [Paper](https://arxiv.org/abs/2612.31753)<br>[PDF](https://arxiv.org/pdf/2612.31753)<br>`2612.31753` |
 | **Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code**<br><sub>Ye Ye, Weicheng Wang</sub> | arXiv · cs.AI<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.29805)<br>[PDF](https://arxiv.org/pdf/2612.29805)<br>`2612.29805` |
 | **Entropy-Weighted Window Coverage for Auditing Language Model Watermarks**<br><sub>Jun Yang</sub> | arXiv · cs.CL<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.29372)<br>[PDF](https://arxiv.org/pdf/2612.29372)<br>`2612.29372` |
 | **Discourse-Level Watermarking using Rhetorical Structure Theory**<br><sub>Charlie McMichael, Dmitri Roussinov, Serge Sharoff</sub> | Proceedings of the 8th International Conference on Natural Language Processing (ICNLP), IEEE, 2026, pp. 291-298<br>**2026** | <img width="400" alt="Discourse-Level Watermarking using Rhetorical Structure Theory" src="https://arxiv.org/html/2612.28797v1/images/flowChartEmbedd.png"> | [Paper](https://arxiv.org/abs/2612.28797)<br>[PDF](https://arxiv.org/pdf/2612.28797)<br>`2612.28797` |
@@ -364,7 +373,7 @@ Papers first indexed during today's update, grouped by category.
 | **On Protecting Agentic Systems' Intellectual Property via Watermarking**<br><sub>Liwen Wang, Zongjie Li, Yuchong Xie et al.</sub> | arXiv · cs.AI<br>**2026** | <img width="400" alt="On Protecting Agentic Systems&#x27; Intellectual Property via Watermarking" src="https://arxiv.org/html/2602.08401/x1.png"> | [Paper](https://arxiv.org/abs/2602.08401)<br>[PDF](https://arxiv.org/pdf/2602.08401)<br>`2602.08401` |
 | **ArcMark: Distortion-Free Multi-Byte LLM Watermark via Optimal Transport**<br><sub>Atefeh Gilani, Sajani Vithana, Carol Xuan Long et al.</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="ArcMark: Distortion-Free Multi-Byte LLM Watermark via Optimal Transport" src="https://arxiv.org/html/2602.07235v2/nfig/llama3_300_tokens_message_accuracy_vs_bytes.png"> | [Paper](https://arxiv.org/abs/2602.07235)<br>[PDF](https://arxiv.org/pdf/2602.07235)<br>`2602.07235` |
 | **A Unified Framework for LLM Watermarks**<br><sub>Thibaud Gloaguen, Robin Staab, Nikola Jovanović et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="A Unified Framework for LLM Watermarks" src="https://arxiv.org/html/2602.06754/x1.png"> | [Paper](https://arxiv.org/abs/2602.06754)<br>[PDF](https://arxiv.org/pdf/2602.06754)<br>`2602.06754` |
-| **WorldCup Sampling for Multi-bit LLM Watermarking**<br><sub>Yidan Wang, Yubing Ren, Yanan Cao et al.</sub> | arXiv · cs.CL<br>**2026** | <img width="400" alt="WorldCup Sampling for Multi-bit LLM Watermarking" src="https://arxiv.org/html/2602.01752v2/x1.png"> | [Paper](https://arxiv.org/abs/2602.01752)<br>[PDF](https://arxiv.org/pdf/2602.01752)<br>`2602.01752` |
+| **WorldCup Sampling for Multi-bit LLM Watermarking**<br><sub>Yidan Wang, Yubing Ren, Yanan Cao et al.</sub> | ICLR 2027<br>**2027** | <img width="400" alt="WorldCup Sampling for Multi-bit LLM Watermarking" src="https://arxiv.org/html/2602.01752v2/x1.png"> | [Paper](https://arxiv.org/abs/2602.01752)<br>[PDF](https://arxiv.org/pdf/2602.01752)<br>`2602.01752` |
 | **MirrorMark: Generalizable Mirrored Sampling for Multi-bit LLM Watermarking**<br><sub>Ya Jiang, Massieh Kordi Boroujeny, Surender Suresh Kumar et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="MirrorMark: Generalizable Mirrored Sampling for Multi-bit LLM Watermarking" src="https://arxiv.org/html/2601.22246v3/figs/CABS.png"> | [Paper](https://arxiv.org/abs/2601.22246)<br>[PDF](https://arxiv.org/pdf/2601.22246)<br>`2601.22246` |
 | **Semantic Differentiation for Tackling Challenges in Watermarking Low-Entropy Constrained Generation Outputs**<br><sub>Nghia T. Le, Alan Ritter, Kartik Goyal</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Semantic Differentiation for Tackling Challenges in Watermarking Low-Entropy Constrained Generation Outputs" src="https://arxiv.org/html/2601.11629/x1.png"> | [Paper](https://arxiv.org/abs/2601.11629)<br>[PDF](https://arxiv.org/pdf/2601.11629)<br>`2601.11629` |
 | **BanglaLorica: Design and Evaluation of a Robust Watermarking Algorithm for Large Language Models in Bangla Text Generation**<br><sub>Amit Bin Tariqul, A N M Zahid Hossain Milkan, Sahab-Al-Chowdhury et al.</sub> | arXiv · cs.CL<br>**2026** | <img width="400" alt="BanglaLorica: Design and Evaluation of a Robust Watermarking Algorithm for Large Language Models in Bangla Text Generation" src="https://arxiv.org/html/2601.04534/x1.png"> | [Paper](https://arxiv.org/abs/2601.04534)<br>[PDF](https://arxiv.org/pdf/2601.04534)<br>`2601.04534` |
@@ -432,10 +441,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Model Ownership and Fingerprinting
 
-**134 papers · newest first**
+**135 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **What Does the Latent Space of a Weight-Space Foundation Model Support?**<br><sub>Quan Mai</sub> | arXiv · cs.LG<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.32780)<br>[PDF](https://arxiv.org/pdf/2612.32780)<br>`2612.32780` |
 | **Entropy-Weighted Window Coverage for Auditing Language Model Watermarks**<br><sub>Jun Yang</sub> | arXiv · cs.CL<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.29372)<br>[PDF](https://arxiv.org/pdf/2612.29372)<br>`2612.29372` |
 | **Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes**<br><sub>Fu Li</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes" src="https://arxiv.org/html/2612.11863v1/figures/03_group_and_total_spectra.png"> | [Paper](https://arxiv.org/abs/2612.11863)<br>[PDF](https://arxiv.org/pdf/2612.11863)<br>`2612.11863` |
 | **Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models**<br><sub>Yaopeng Wang, Huiyu Xu, Zhibo Wang et al.</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models" src="https://arxiv.org/html/2612.09348v1/Introduction.png"> | [Paper](https://arxiv.org/abs/2612.09348)<br>[PDF](https://arxiv.org/pdf/2612.09348)<br>`2612.09348` |
