@@ -4,47 +4,44 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-22 21:36 CST &nbsp; · &nbsp; **Indexed:** 450 unique papers
+**Last updated:** 2026-12-23 21:13 CST &nbsp; · &nbsp; **Indexed:** 451 unique papers
 
 ## Categories
 
 - [Image and Video Watermarking](#image-and-video-watermarking) · 152 papers
-- [Generative AI Watermarking](#generative-ai-watermarking) · 49 papers
+- [Generative AI Watermarking](#generative-ai-watermarking) · 50 papers
 - [Text and LLM Watermarking](#text-and-llm-watermarking) · 159 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 135 papers
 
-## Today's additions · 2026-12-22
+## Today's additions · 2026-12-23
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 3 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
 
-- [DynaSeal: Robust Video Watermarking for Dynamic Partial Screen-Shooting](https://arxiv.org/abs/2612.32472) — 2026-12-15
-- [SafeSpike: Watermarking for Unified Spike Image Provenance](https://arxiv.org/abs/2612.32447) — 2026-12-14
-- [QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck](https://arxiv.org/abs/2612.31606) — 2026-11-05
+- No new papers today.
 
 </details>
 
 <details>
 <summary><b><a href="#generative-ai-watermarking">Generative AI Watermarking</a></b> · 1 new papers</summary>
 
-- [QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck](https://arxiv.org/abs/2612.31606) — 2026-11-05
+- [Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization](https://arxiv.org/abs/2612.37383) — 2026-12-22
 
 </details>
 
 <details>
-<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 2 new papers</summary>
+<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 0 new papers</summary>
 
-- [Signals and Limits of Black-Box Text Watermark Detection](https://arxiv.org/abs/2612.35509) — 2026-12-21
-- ["It's MY writing": Making Sense of the Claude Watermark Controversy](https://arxiv.org/abs/2612.31753) — 2026-12-18
+- No new papers today.
 
 </details>
 
 <details>
-<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 1 new papers</summary>
+<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 0 new papers</summary>
 
-- [What Does the Latent Space of a Weight-Space Foundation Model Support?](https://arxiv.org/abs/2612.32780) — 2026-12-20
+- No new papers today.
 
 </details>
 
@@ -219,10 +216,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Generative AI Watermarking
 
-**49 papers · newest first**
+**50 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization**<br><sub>Xiaoxi Kong, Jiajie Wu, Qi Chang et al.</sub> | AAAI 2027<br>**2027** | <img width="400" alt="Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization" src="https://arxiv.org/html/2612.37383v1/teaser.png"> | [Paper](https://arxiv.org/abs/2612.37383)<br>[PDF](https://arxiv.org/pdf/2612.37383)<br>`2612.37383` |
 | **Native Evasion Is Not Removal: Recovery-Aware Evaluation and Pathway-Restricted Regeneration for Latent Watermarks**<br><sub>Hon Ming Yam, Chun Pong Lau</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Native Evasion Is Not Removal: Recovery-Aware Evaluation and Pathway-Restricted Regeneration for Latent Watermarks" src="https://arxiv.org/html/2612.05397v1/fig1_teaser.png"> | [Paper](https://arxiv.org/abs/2612.05397)<br>[PDF](https://arxiv.org/pdf/2612.05397)<br>`2612.05397` |
 | **Towards Computational Robustness of Latent Diffusion Watermarking Against Removal Attacks with Adaptive Detector Access**<br><sub>De Zhang Lee, Ee-Chien Chang</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.01318)<br>[PDF](https://arxiv.org/pdf/2612.01318)<br>`2612.01318` |
 | **QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck**<br><sub>Nidhi Soni, Richa Singh, Mayank Vatsa</sub> | arXiv · cs.ET<br>**2026** | <img width="400" alt="QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck" src="https://arxiv.org/html/2612.31606v1/Images/QHDM_fig.png"> | [Paper](https://arxiv.org/abs/2612.31606)<br>[PDF](https://arxiv.org/pdf/2612.31606)<br>`2612.31606` |

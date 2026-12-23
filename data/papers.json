@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-22T13:36:39.844691+00:00",
+    "last_updated": "2026-12-23T13:13:28.563411+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -1036,6 +1036,26 @@
         "published": "2026-11-05",
         "title": "QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck",
         "updated": "2026-11-05"
+      },
+      "2612.37383": {
+        "abs_url": "https://arxiv.org/abs/2612.37383",
+        "abstract": "Diffusion watermarks enable robust provenance verification for AI-generated images. However, this desirable robustness can also create attribution ambiguity: a maliciously edited image may remain linked to its original source, causing provenance evidence to be mistaken for evidence of content integrity. A watermark payload is embedded by retaining or swapping pairs of initial latent values, preserving the latent value multiset and empirical marginal distribution. During decoding, inverted latent pairs are aggregated according to their signal margins to recover a provisional payload. Rather than using a separate localization watermark, we reuse the decoded payload to reconstruct an authenticated latent reference for the suspected image. Sign mismatches with this reference provide training-free tampering evidence, while the resulting tampering map suppresses corrupted latent pairs during a second decoding pass. Experiments on diffusion and flow matching generators demonstrate that our method improves watermark recovery with preserving generation quality, and additionally enables accurate tamper localization.",
+        "arxiv_id": "2612.37383",
+        "authors": [
+          "Xiaoxi Kong",
+          "Jiajie Wu",
+          "Qi Chang",
+          "Bin Li"
+        ],
+        "comment": "Accepted to AAAI 2027; Project page: https://github.com/Map1eWu/SelfAuthDiffusion/",
+        "first_seen": "2026-12-23",
+        "introduction_image": "https://arxiv.org/html/2612.37383v1/teaser.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.37383",
+        "primary_category": "cs.CV",
+        "published": "2026-12-22",
+        "title": "Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization",
+        "updated": "2026-12-22"
       }
     },
     "Image and Video Watermarking": {
@@ -10178,13 +10198,13 @@
       },
       "2611.39688": {
         "abs_url": "https://arxiv.org/abs/2611.39688",
-        "abstract": "Pseudorandom error-correcting codes (PRCs) give undetectable and robust watermarks for large language models (LLMs). To our knowledge, the permuted Reed--Solomon code (PRSC) is the most robust PRC against worst-case edits, and its security rests on an asymptotic conjecture that has not been tested at deployable sizes. We give a keyless distinguisher for PRSC that counts the symbols at which two responses agree, a count that the secret permutations leave unchanged. We derive the exact distribution of the agreement count and the resulting sample cost $T\\approx 6/\\sqrt{D}$, where $D$ is the information per pair of responses. The cost $T$ grows as $2^{Θ(k\\log k)}$ in the message dimension $k$, which is superpolynomial in the code length $n$, so it does not contradict the conjecture, which requires $T=\\mathrm{poly}(n)$. Expressed in tokens, the cost depends on the language model only through its mean bit-flip probability $\\bar{p}$ and its embedded bits per token $κ$. Under an i.i.d. symbol model, we show that no dimension $k\\geq 2$ is decodable within the Guruswami--Sudan radius once $\\bar{p}\\geq 1-1/\\sqrt{2}$. With measured GPT-2 and Llama-2-7B statistics at gate $τ=0.2$, this translates to the fact that a 300-word response gives a cost between $2^{29}$ and $2^{58}$ (extra channel noise $η=0.1$ or $0.2$), and $2^{128}$ needs about 1000--1600 words for GPT-2 and 3500--4400 for Llama-2-7B. Our end-to-end experiments on both models, at code length $17$, agree with the predicted cost within about $0.3$ bit in most settings.",
+        "abstract": "Pseudorandom error-correcting codes (PRCs) give undetectable and robust watermarks for large language models (LLMs). To our knowledge, the permuted Reed--Solomon code (PRSC) is the most robust PRC against worst-case edits, and its security rests on an asymptotic conjecture that has not been tested at deployable sizes. We give a keyless distinguisher for PRSC that counts the symbols at which two responses agree, a count that the secret permutations leave unchanged. We derive the exact distribution of the agreement count and the resulting sample cost $T\\approx 6/\\sqrt{D}$, where $D$ is the information per pair of responses. The cost $T$ grows as $2^{Θ(k\\log k)}$ in the message dimension $k$, which is superpolynomial in the code length $n$, so it does not contradict the conjecture, which requires $T=\\mathrm{poly}(n)$. Expressed in tokens, the cost depends on the language model only through its mean bit-flip probability $\\bar p$ and its embedded bits per token $κ$. Under an i.i.d.\\ symbol model, we show that no dimension $k\\ge3$ is decodable within the Guruswami--Sudan radius once $\\bar p\\ge1-1/\\sqrt2$. With measured GPT-2 and Llama-2-7B statistics at gate $τ=0.2$, this distinguisher needs only $2^{29}$ to $2^{58}$ responses for $300$-word responses (extra channel noise $η=0.1$ or $0.2$), and raising its cost to $2^{128}$ takes about 1000--1600 words for GPT-2 and 3500--4400 for Llama-2-7B. A second distinguisher, based on the exact agreement-count distribution and accounting for pairs that share a codeword, lowers the cost by up to $15$ bits. End-to-end experiments with oracle alignment support the predicted cost on both models.",
         "arxiv_id": "2611.39688",
         "authors": [
           "Shuiyin Liu",
           "Amin Sakzad"
         ],
-        "comment": "12 pages, 7 tables, 1 figure",
+        "comment": "18 pages, 11 tables, 2 figures",
         "first_seen": "2026-12-03",
         "introduction_image": null,
         "journal_reference": null,
@@ -10192,7 +10212,7 @@
         "primary_category": "cs.CR",
         "published": "2026-11-29",
         "title": "Concrete Cryptanalysis of the Permuted Reed--Solomon Pseudorandom Code for LLM Watermarking",
-        "updated": "2026-11-29"
+        "updated": "2026-12-22"
       },
       "2612.09627": {
         "abs_url": "https://arxiv.org/abs/2612.09627",
