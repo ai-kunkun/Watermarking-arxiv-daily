@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-23T13:13:28.563411+00:00",
+    "last_updated": "2026-12-24T13:22:27.294080+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -4274,6 +4274,27 @@
         "published": "2026-12-15",
         "title": "DynaSeal: Robust Video Watermarking for Dynamic Partial Screen-Shooting",
         "updated": "2026-12-15"
+      },
+      "2612.38113": {
+        "abs_url": "https://arxiv.org/abs/2612.38113",
+        "abstract": "Recent progress in text-to-image diffusion has increased the need for invisible and tamper-resilient watermarking that preserves visual fidelity and prompt alignment. Existing methods often trade off robustness, imperceptibility, or scalability, and may introduce semantic drift. We introduce NullGuard, a training-free, plug-and-play framework that embeds cryptographically keyed signals in low-sensitivity directions of pretrained diffusion Jacobians through user-specific rotations. A lightweight Gauss--Newton pivot with perceptual masking restricts perturbations to watermark-relevant components, while a calibrated keyed forward likelihood-gap test enables reliable verification. Experiments on MS-COCO and DiffusionDB show that NullGuard achieves up to 99\\% detection under common attacks, including blur and JPEG compression, while maintaining PSNR $\\ge$ 45 dB and strong semantic fidelity.",
+        "arxiv_id": "2612.38113",
+        "authors": [
+          "Inzamamul Alam",
+          "Md Tanvir Islam",
+          "Juhun Lee",
+          "Sangtae Ahn",
+          "Simon S. Woo"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-24",
+        "introduction_image": "https://arxiv.org/html/2612.38113v1/Figure/teaser_1.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.38113",
+        "primary_category": "cs.CV",
+        "published": "2026-12-23",
+        "title": "NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking",
+        "updated": "2026-12-23"
       }
     },
     "Model Ownership and Fingerprinting": {

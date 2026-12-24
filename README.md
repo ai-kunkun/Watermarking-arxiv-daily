@@ -4,30 +4,30 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-23 21:13 CST &nbsp; · &nbsp; **Indexed:** 451 unique papers
+**Last updated:** 2026-12-24 21:22 CST &nbsp; · &nbsp; **Indexed:** 452 unique papers
 
 ## Categories
 
-- [Image and Video Watermarking](#image-and-video-watermarking) · 152 papers
+- [Image and Video Watermarking](#image-and-video-watermarking) · 153 papers
 - [Generative AI Watermarking](#generative-ai-watermarking) · 50 papers
 - [Text and LLM Watermarking](#text-and-llm-watermarking) · 159 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 135 papers
 
-## Today's additions · 2026-12-23
+## Today's additions · 2026-12-24
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking](https://arxiv.org/abs/2612.38113) — 2026-12-23
 
 </details>
 
 <details>
-<summary><b><a href="#generative-ai-watermarking">Generative AI Watermarking</a></b> · 1 new papers</summary>
+<summary><b><a href="#generative-ai-watermarking">Generative AI Watermarking</a></b> · 0 new papers</summary>
 
-- [Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization](https://arxiv.org/abs/2612.37383) — 2026-12-22
+- No new papers today.
 
 </details>
 
@@ -57,10 +57,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Image and Video Watermarking
 
-**152 papers · newest first**
+**153 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking**<br><sub>Inzamamul Alam, Md Tanvir Islam, Juhun Lee et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking" src="https://arxiv.org/html/2612.38113v1/Figure/teaser_1.png"> | [Paper](https://arxiv.org/abs/2612.38113)<br>[PDF](https://arxiv.org/pdf/2612.38113)<br>`2612.38113` |
 | **What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins**<br><sub>Chengguo Zhang, Ping Ping, Zhiying Zhu et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins" src="https://arxiv.org/html/2612.27927v1/introduction.png"> | [Paper](https://arxiv.org/abs/2612.27927)<br>[PDF](https://arxiv.org/pdf/2612.27927)<br>`2612.27927` |
 | **Post-hoc, Source-agnostic Image Watermarking Robust Against Next-frame Prediction Attack**<br><sub>Tin Thein Thwel, Kar Wai Fok, Vrizlynn L. L. Thing</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Post-hoc, Source-agnostic Image Watermarking Robust Against Next-frame Prediction Attack" src="https://arxiv.org/html/2612.27719v1/fig2_cell_survival.png"> | [Paper](https://arxiv.org/abs/2612.27719)<br>[PDF](https://arxiv.org/pdf/2612.27719)<br>`2612.27719` |
 | **DynaSeal: Robust Video Watermarking for Dynamic Partial Screen-Shooting**<br><sub>Wanjing He, Jinchang Xu, Fangyuan Zhao et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="DynaSeal: Robust Video Watermarking for Dynamic Partial Screen-Shooting" src="https://arxiv.org/html/2612.32472v1/teaser.png"> | [Paper](https://arxiv.org/abs/2612.32472)<br>[PDF](https://arxiv.org/pdf/2612.32472)<br>`2612.32472` |
