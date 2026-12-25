@@ -4,23 +4,23 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-24 21:22 CST &nbsp; · &nbsp; **Indexed:** 452 unique papers
+**Last updated:** 2026-12-25 21:11 CST &nbsp; · &nbsp; **Indexed:** 453 unique papers
 
 ## Categories
 
 - [Image and Video Watermarking](#image-and-video-watermarking) · 153 papers
 - [Generative AI Watermarking](#generative-ai-watermarking) · 50 papers
-- [Text and LLM Watermarking](#text-and-llm-watermarking) · 159 papers
+- [Text and LLM Watermarking](#text-and-llm-watermarking) · 160 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 135 papers
 
-## Today's additions · 2026-12-24
+## Today's additions · 2026-12-25
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 1 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
 
-- [NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking](https://arxiv.org/abs/2612.38113) — 2026-12-23
+- No new papers today.
 
 </details>
 
@@ -32,9 +32,9 @@ Papers first indexed during today's update, grouped by category.
 </details>
 
 <details>
-<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark](https://arxiv.org/abs/2612.40475) — 2026-12-24
 
 </details>
 
@@ -274,10 +274,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Text and LLM Watermarking
 
-**159 papers · newest first**
+**160 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark**<br><sub>Hongliang Liu, Yuhao Wu</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.40475)<br>[PDF](https://arxiv.org/pdf/2612.40475)<br>`2612.40475` |
 | **Signals and Limits of Black-Box Text Watermark Detection**<br><sub>Haonan Huang</sub> | arXiv · cs.CL<br>**2026** | <img width="400" alt="Signals and Limits of Black-Box Text Watermark Detection" src="https://arxiv.org/html/2612.35509v1/stripe.png"> | [Paper](https://arxiv.org/abs/2612.35509)<br>[PDF](https://arxiv.org/pdf/2612.35509)<br>`2612.35509` |
 | **"It's MY writing": Making Sense of the Claude Watermark Controversy**<br><sub>Huiqian Lai, Runze Ding</sub> | ACM CHI 2027<br>**2027** | <img width="400" alt="&quot;It&#x27;s MY writing&quot;: Making Sense of the Claude Watermark Controversy" src="https://arxiv.org/html/2612.31753v1/figures/teaser_invisible_watermark.png"> | [Paper](https://arxiv.org/abs/2612.31753)<br>[PDF](https://arxiv.org/pdf/2612.31753)<br>`2612.31753` |
 | **Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code**<br><sub>Ye Ye, Weicheng Wang</sub> | arXiv · cs.AI<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.29805)<br>[PDF](https://arxiv.org/pdf/2612.29805)<br>`2612.29805` |

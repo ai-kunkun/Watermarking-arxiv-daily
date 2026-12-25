@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-24T13:22:27.294080+00:00",
+    "last_updated": "2026-12-25T13:11:08.974418+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -1055,7 +1055,7 @@
         "primary_category": "cs.CV",
         "published": "2026-12-22",
         "title": "Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization",
-        "updated": "2026-12-22"
+        "updated": "2026-12-24"
       }
     },
     "Image and Video Watermarking": {
@@ -10448,6 +10448,24 @@
         "published": "2026-12-21",
         "title": "Signals and Limits of Black-Box Text Watermark Detection",
         "updated": "2026-12-21"
+      },
+      "2612.40475": {
+        "abs_url": "https://arxiv.org/abs/2612.40475",
+        "abstract": "Language-model providers keep the watermark key secret to control detection, yet publish much watermarked text. We ask what the key protects in table-based SynthID-Text. Each watermark score depends on the text only through a public index, so published text carries the watermark in a histogram of these indices. We find that a keyless detector built from one configuration's published documents detects the watermark on new prompts. On unedited Qwen2.5-7B text, the detector separates watermarked from unwatermarked documents with an AUROC of 0.973. On new prompts, AUROC is equivalent for 16-bit and 64-bit seeds, so wider seeds do not stop this detection. The detector's thresholds need unwatermarked text of the same model and prompt distribution. For strong watermarks, an observer can name a document's configuration or abstain; among eight candidates, 99.1\\% of its names for watermarked documents are correct. With a searchable table seed, we recover the effective key from the same histogram. With this key, an attacker forges the watermark offline. At a fixed 30\\% of sentences rewritten, the attacker evades the provider's detector on 93.3\\% of documents with judge-rated meaning preserved. The seed thus protects the scoring rule only when it lies outside every family that we can search. Providers should therefore assume that observers of published text can detect the watermark without the key, and watermark designs may need a key-dependent index.",
+        "arxiv_id": "2612.40475",
+        "authors": [
+          "Hongliang Liu",
+          "Yuhao Wu"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-25",
+        "introduction_image": null,
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.40475",
+        "primary_category": "cs.CR",
+        "published": "2026-12-24",
+        "title": "Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark",
+        "updated": "2026-12-24"
       }
     }
   }
