@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-28T15:44:33.662442+00:00",
+    "last_updated": "2026-12-29T14:39:48.781188+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -4295,6 +4295,24 @@
         "published": "2026-12-23",
         "title": "NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking",
         "updated": "2026-12-23"
+      },
+      "2612.41750": {
+        "abs_url": "https://arxiv.org/abs/2612.41750",
+        "abstract": "In quantization index modulation, the labeling from message symbols to lattice cosets is usually preset, ignoring the image content and the message statistics. Content-aware key-aided semi-blind watermarking methods adjust the labeling by the host statistics to reduce the embedding distortion, but the cost built on hit frequencies characterizes the distortion only indirectly. This letter treats the labeling as the optimization object and proposes distortion-aware quantization index modulation for image watermarking. The cost matrix is built from the image-estimated average coset distortion and the symbol prior given by the message source to directly characterize the expected embedding distortion, and minimum cost matching yields the labeling that minimizes it. Experiments on two datasets show that, compared with conventional and content-aware quantization index modulation, the proposed algorithm reduces the embedding distortion and improves the imperceptibility without loss of noise robustness.",
+        "arxiv_id": "2612.41750",
+        "authors": [
+          "Chuntao Lin",
+          "Shijun Xiang"
+        ],
+        "comment": null,
+        "first_seen": "2026-12-29",
+        "introduction_image": "https://arxiv.org/html/2612.41750v1/test_image.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.41750",
+        "primary_category": "eess.IV",
+        "published": "2026-12-25",
+        "title": "Distortion-Aware Quantization Index Modulation for Image Watermarking",
+        "updated": "2026-12-25"
       }
     },
     "Model Ownership and Fingerprinting": {
@@ -10416,13 +10434,13 @@
       },
       "2612.31753": {
         "abs_url": "https://arxiv.org/abs/2612.31753",
-        "abstract": "In August 2026, Anthropic proposed an invisible text watermark for Claude, prompting debate over how detection results should inform judgments about writers. We clustered 21,313 X posts to guide purposive sampling of posts across topics. Qualitative analysis of 1,537 posts identified four interpretive practices. A positive result could not show whether Claude drafted or heavily edited a text. Accounts of drafting and editing did not settle authorship because participants disagreed over what counted as writing. Some supporters treated accepting the watermark as a sign of honesty, so writers who disclosed AI use still risked suspicion for objecting. Participants asked whether writers could verify results themselves and who should judge their work. We argue that writers' agency includes examining the evidence, explaining their contributions, and having objections considered by someone authorized to revise the judgment. We recommend that institutions share detection reports with writers and that AI providers explain detection limits.",
+        "abstract": "In August 2026, Anthropic proposed an invisible text watermark for Claude, prompting debate over how detection results should inform judgments about writers. We clustered 21,313 X posts to identify key topics and guide purposive sampling. Qualitative analysis of 1,537 posts identified four interpretive practices. A positive result could not show whether Claude drafted or heavily edited a text. Accounts of drafting and editing did not settle authorship because participants disagreed over what counted as writing. Some supporters treated accepting the watermark as a sign of honesty, so writers who disclosed AI use still risked suspicion for objecting. Participants asked whether writers could verify results themselves and who should judge their work. We argue that writers' agency includes examining the evidence, explaining their contributions, and having objections considered by someone authorized to revise the judgment. We recommend that institutions share detection reports with writers and that AI providers explain detection limits.",
         "arxiv_id": "2612.31753",
         "authors": [
           "Huiqian Lai",
           "Runze Ding"
         ],
-        "comment": "Conditionally accepted at ACM CHI 2027",
+        "comment": "Accepted to CHI 2027. Camera-ready version; 33 pages",
         "first_seen": "2026-12-22",
         "introduction_image": "https://arxiv.org/html/2612.31753v1/figures/teaser_invisible_watermark.png",
         "journal_reference": null,
@@ -10430,7 +10448,7 @@
         "primary_category": "cs.HC",
         "published": "2026-12-18",
         "title": "\"It's MY writing\": Making Sense of the Claude Watermark Controversy",
-        "updated": "2026-12-18"
+        "updated": "2026-12-27"
       },
       "2612.35509": {
         "abs_url": "https://arxiv.org/abs/2612.35509",
@@ -10466,6 +10484,26 @@
         "published": "2026-12-24",
         "title": "Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark",
         "updated": "2026-12-24"
+      },
+      "2612.41934": {
+        "abs_url": "https://arxiv.org/abs/2612.41934",
+        "abstract": "Detecting watermarked text generated by large language models is challenging when the text is partially edited by humans, resulting in a sparse and unevenly distributed watermark signal. These difficulties are amplified under high-temperature generation, where increased sampling randomness flattens token distributions and substantially reduces the effectiveness of global detection statistics. We propose a localized score-based detection method that addresses these challenges by concentrating on regions of the text where watermark signal remains informative. The approach learns token-level scores using probabilistic classification, adaptively selects windows with higher signal content, and applies bootstrap calibration for data-driven tuning. It does not require knowledge of the contamination rate or access to next-token probabilities, and applies to both sparse and constant contamination regimes. We show that, in the sparse setting, the proposed method achieves optimal detection rates, and that using learned scores instead of oracle scores, preserves these rates. Empirical results demonstrate reliable detection in high-temperature regimes where existing global methods lose power.",
+        "arxiv_id": "2612.41934",
+        "authors": [
+          "Saptaswa Manna",
+          "Eeshan Modak",
+          "Shubhada Agrawal",
+          "Anant Raj"
+        ],
+        "comment": "63 pages",
+        "first_seen": "2026-12-29",
+        "introduction_image": "https://arxiv.org/html/2612.41934v1/llm_wm1.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.41934",
+        "primary_category": "stat.ML",
+        "published": "2026-12-25",
+        "title": "Spatial Localized Approach for LLM Watermarks Detection under Human Edits",
+        "updated": "2026-12-25"
       }
     }
   }

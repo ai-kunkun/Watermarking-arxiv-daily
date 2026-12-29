@@ -4,23 +4,23 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-28 23:44 CST &nbsp; · &nbsp; **Indexed:** 453 unique papers
+**Last updated:** 2026-12-29 22:39 CST &nbsp; · &nbsp; **Indexed:** 455 unique papers
 
 ## Categories
 
-- [Image and Video Watermarking](#image-and-video-watermarking) · 153 papers
+- [Image and Video Watermarking](#image-and-video-watermarking) · 154 papers
 - [Generative AI Watermarking](#generative-ai-watermarking) · 50 papers
-- [Text and LLM Watermarking](#text-and-llm-watermarking) · 160 papers
+- [Text and LLM Watermarking](#text-and-llm-watermarking) · 161 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 135 papers
 
-## Today's additions · 2026-12-28
+## Today's additions · 2026-12-29
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [Distortion-Aware Quantization Index Modulation for Image Watermarking](https://arxiv.org/abs/2612.41750) — 2026-12-25
 
 </details>
 
@@ -32,9 +32,9 @@ Papers first indexed during today's update, grouped by category.
 </details>
 
 <details>
-<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [Spatial Localized Approach for LLM Watermarks Detection under Human Edits](https://arxiv.org/abs/2612.41934) — 2026-12-25
 
 </details>
 
@@ -57,10 +57,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Image and Video Watermarking
 
-**153 papers · newest first**
+**154 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Distortion-Aware Quantization Index Modulation for Image Watermarking**<br><sub>Chuntao Lin, Shijun Xiang</sub> | arXiv · eess.IV<br>**2026** | <img width="400" alt="Distortion-Aware Quantization Index Modulation for Image Watermarking" src="https://arxiv.org/html/2612.41750v1/test_image.png"> | [Paper](https://arxiv.org/abs/2612.41750)<br>[PDF](https://arxiv.org/pdf/2612.41750)<br>`2612.41750` |
 | **NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking**<br><sub>Inzamamul Alam, Md Tanvir Islam, Juhun Lee et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking" src="https://arxiv.org/html/2612.38113v1/Figure/teaser_1.png"> | [Paper](https://arxiv.org/abs/2612.38113)<br>[PDF](https://arxiv.org/pdf/2612.38113)<br>`2612.38113` |
 | **What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins**<br><sub>Chengguo Zhang, Ping Ping, Zhiying Zhu et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins" src="https://arxiv.org/html/2612.27927v1/introduction.png"> | [Paper](https://arxiv.org/abs/2612.27927)<br>[PDF](https://arxiv.org/pdf/2612.27927)<br>`2612.27927` |
 | **Post-hoc, Source-agnostic Image Watermarking Robust Against Next-frame Prediction Attack**<br><sub>Tin Thein Thwel, Kar Wai Fok, Vrizlynn L. L. Thing</sub> | arXiv · cs.CR<br>**2026** | <img width="400" alt="Post-hoc, Source-agnostic Image Watermarking Robust Against Next-frame Prediction Attack" src="https://arxiv.org/html/2612.27719v1/fig2_cell_survival.png"> | [Paper](https://arxiv.org/abs/2612.27719)<br>[PDF](https://arxiv.org/pdf/2612.27719)<br>`2612.27719` |
@@ -274,13 +275,14 @@ Papers first indexed during today's update, grouped by category.
 
 ## Text and LLM Watermarking
 
-**160 papers · newest first**
+**161 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Spatial Localized Approach for LLM Watermarks Detection under Human Edits**<br><sub>Saptaswa Manna, Eeshan Modak, Shubhada Agrawal et al.</sub> | arXiv · stat.ML<br>**2026** | <img width="400" alt="Spatial Localized Approach for LLM Watermarks Detection under Human Edits" src="https://arxiv.org/html/2612.41934v1/llm_wm1.png"> | [Paper](https://arxiv.org/abs/2612.41934)<br>[PDF](https://arxiv.org/pdf/2612.41934)<br>`2612.41934` |
 | **Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark**<br><sub>Hongliang Liu, Yuhao Wu</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.40475)<br>[PDF](https://arxiv.org/pdf/2612.40475)<br>`2612.40475` |
 | **Signals and Limits of Black-Box Text Watermark Detection**<br><sub>Haonan Huang</sub> | arXiv · cs.CL<br>**2026** | <img width="400" alt="Signals and Limits of Black-Box Text Watermark Detection" src="https://arxiv.org/html/2612.35509v1/stripe.png"> | [Paper](https://arxiv.org/abs/2612.35509)<br>[PDF](https://arxiv.org/pdf/2612.35509)<br>`2612.35509` |
-| **"It's MY writing": Making Sense of the Claude Watermark Controversy**<br><sub>Huiqian Lai, Runze Ding</sub> | ACM CHI 2027<br>**2027** | <img width="400" alt="&quot;It&#x27;s MY writing&quot;: Making Sense of the Claude Watermark Controversy" src="https://arxiv.org/html/2612.31753v1/figures/teaser_invisible_watermark.png"> | [Paper](https://arxiv.org/abs/2612.31753)<br>[PDF](https://arxiv.org/pdf/2612.31753)<br>`2612.31753` |
+| **"It's MY writing": Making Sense of the Claude Watermark Controversy**<br><sub>Huiqian Lai, Runze Ding</sub> | CHI 2027<br>**2027** | <img width="400" alt="&quot;It&#x27;s MY writing&quot;: Making Sense of the Claude Watermark Controversy" src="https://arxiv.org/html/2612.31753v1/figures/teaser_invisible_watermark.png"> | [Paper](https://arxiv.org/abs/2612.31753)<br>[PDF](https://arxiv.org/pdf/2612.31753)<br>`2612.31753` |
 | **Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code**<br><sub>Ye Ye, Weicheng Wang</sub> | arXiv · cs.AI<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.29805)<br>[PDF](https://arxiv.org/pdf/2612.29805)<br>`2612.29805` |
 | **Entropy-Weighted Window Coverage for Auditing Language Model Watermarks**<br><sub>Jun Yang</sub> | arXiv · cs.CL<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.29372)<br>[PDF](https://arxiv.org/pdf/2612.29372)<br>`2612.29372` |
 | **Discourse-Level Watermarking using Rhetorical Structure Theory**<br><sub>Charlie McMichael, Dmitri Roussinov, Serge Sharoff</sub> | Proceedings of the 8th International Conference on Natural Language Processing (ICNLP), IEEE, 2026, pp. 291-298<br>**2026** | <img width="400" alt="Discourse-Level Watermarking using Rhetorical Structure Theory" src="https://arxiv.org/html/2612.28797v1/images/flowChartEmbedd.png"> | [Paper](https://arxiv.org/abs/2612.28797)<br>[PDF](https://arxiv.org/pdf/2612.28797)<br>`2612.28797` |
