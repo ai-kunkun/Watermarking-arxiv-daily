@@ -4,23 +4,23 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-29 22:39 CST &nbsp; · &nbsp; **Indexed:** 455 unique papers
+**Last updated:** 2026-12-30 21:46 CST &nbsp; · &nbsp; **Indexed:** 456 unique papers
 
 ## Categories
 
 - [Image and Video Watermarking](#image-and-video-watermarking) · 154 papers
 - [Generative AI Watermarking](#generative-ai-watermarking) · 50 papers
-- [Text and LLM Watermarking](#text-and-llm-watermarking) · 161 papers
-- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 135 papers
+- [Text and LLM Watermarking](#text-and-llm-watermarking) · 162 papers
+- [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 136 papers
 
-## Today's additions · 2026-12-29
+## Today's additions · 2026-12-30
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 1 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
 
-- [Distortion-Aware Quantization Index Modulation for Image Watermarking](https://arxiv.org/abs/2612.41750) — 2026-12-25
+- No new papers today.
 
 </details>
 
@@ -34,14 +34,14 @@ Papers first indexed during today's update, grouped by category.
 <details>
 <summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
 
-- [Spatial Localized Approach for LLM Watermarks Detection under Human Edits](https://arxiv.org/abs/2612.41934) — 2026-12-25
+- [Optimal Calibration and Power Limits for Large Language Model Watermark Detection](https://arxiv.org/abs/2612.46062) — 2026-12-29
 
 </details>
 
 <details>
-<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 0 new papers</summary>
+<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [Optimal Calibration and Power Limits for Large Language Model Watermark Detection](https://arxiv.org/abs/2612.46062) — 2026-12-29
 
 </details>
 
@@ -275,10 +275,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Text and LLM Watermarking
 
-**161 papers · newest first**
+**162 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Optimal Calibration and Power Limits for Large Language Model Watermark Detection**<br><sub>Caixing Wang, Chao Ying, Xingdong Feng et al.</sub> | arXiv · stat.ML<br>**2026** | <img width="400" alt="Optimal Calibration and Power Limits for Large Language Model Watermark Detection" src="https://arxiv.org/html/2612.46062v1/Figure3_sim.png"> | [Paper](https://arxiv.org/abs/2612.46062)<br>[PDF](https://arxiv.org/pdf/2612.46062)<br>`2612.46062` |
 | **Spatial Localized Approach for LLM Watermarks Detection under Human Edits**<br><sub>Saptaswa Manna, Eeshan Modak, Shubhada Agrawal et al.</sub> | arXiv · stat.ML<br>**2026** | <img width="400" alt="Spatial Localized Approach for LLM Watermarks Detection under Human Edits" src="https://arxiv.org/html/2612.41934v1/llm_wm1.png"> | [Paper](https://arxiv.org/abs/2612.41934)<br>[PDF](https://arxiv.org/pdf/2612.41934)<br>`2612.41934` |
 | **Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark**<br><sub>Hongliang Liu, Yuhao Wu</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.40475)<br>[PDF](https://arxiv.org/pdf/2612.40475)<br>`2612.40475` |
 | **Signals and Limits of Black-Box Text Watermark Detection**<br><sub>Haonan Huang</sub> | arXiv · cs.CL<br>**2026** | <img width="400" alt="Signals and Limits of Black-Box Text Watermark Detection" src="https://arxiv.org/html/2612.35509v1/stripe.png"> | [Paper](https://arxiv.org/abs/2612.35509)<br>[PDF](https://arxiv.org/pdf/2612.35509)<br>`2612.35509` |
@@ -443,10 +444,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Model Ownership and Fingerprinting
 
-**135 papers · newest first**
+**136 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Optimal Calibration and Power Limits for Large Language Model Watermark Detection**<br><sub>Caixing Wang, Chao Ying, Xingdong Feng et al.</sub> | arXiv · stat.ML<br>**2026** | <img width="400" alt="Optimal Calibration and Power Limits for Large Language Model Watermark Detection" src="https://arxiv.org/html/2612.46062v1/Figure3_sim.png"> | [Paper](https://arxiv.org/abs/2612.46062)<br>[PDF](https://arxiv.org/pdf/2612.46062)<br>`2612.46062` |
 | **What Does the Latent Space of a Weight-Space Foundation Model Support?**<br><sub>Quan Mai</sub> | arXiv · cs.LG<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.32780)<br>[PDF](https://arxiv.org/pdf/2612.32780)<br>`2612.32780` |
 | **Entropy-Weighted Window Coverage for Auditing Language Model Watermarks**<br><sub>Jun Yang</sub> | arXiv · cs.CL<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.29372)<br>[PDF](https://arxiv.org/pdf/2612.29372)<br>`2612.29372` |
 | **Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes**<br><sub>Fu Li</sub> | arXiv · cs.LG<br>**2026** | <img width="400" alt="Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes" src="https://arxiv.org/html/2612.11863v1/figures/03_group_and_total_spectra.png"> | [Paper](https://arxiv.org/abs/2612.11863)<br>[PDF](https://arxiv.org/pdf/2612.11863)<br>`2612.11863` |
