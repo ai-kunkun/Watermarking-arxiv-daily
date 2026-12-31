@@ -4,23 +4,23 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2026-12-30 21:46 CST &nbsp; · &nbsp; **Indexed:** 456 unique papers
+**Last updated:** 2026-12-31 21:58 CST &nbsp; · &nbsp; **Indexed:** 458 unique papers
 
 ## Categories
 
-- [Image and Video Watermarking](#image-and-video-watermarking) · 154 papers
+- [Image and Video Watermarking](#image-and-video-watermarking) · 155 papers
 - [Generative AI Watermarking](#generative-ai-watermarking) · 50 papers
-- [Text and LLM Watermarking](#text-and-llm-watermarking) · 162 papers
+- [Text and LLM Watermarking](#text-and-llm-watermarking) · 163 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 136 papers
 
-## Today's additions · 2026-12-30
+## Today's additions · 2026-12-31
 
 Papers first indexed during today's update, grouped by category.
 
 <details>
-<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 0 new papers</summary>
+<summary><b><a href="#image-and-video-watermarking">Image and Video Watermarking</a></b> · 1 new papers</summary>
 
-- No new papers today.
+- [Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.48688) — 2026-12-30
 
 </details>
 
@@ -34,14 +34,14 @@ Papers first indexed during today's update, grouped by category.
 <details>
 <summary><b><a href="#text-and-llm-watermarking">Text and LLM Watermarking</a></b> · 1 new papers</summary>
 
-- [Optimal Calibration and Power Limits for Large Language Model Watermark Detection](https://arxiv.org/abs/2612.46062) — 2026-12-29
+- [UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling](https://arxiv.org/abs/2612.48677) — 2026-12-30
 
 </details>
 
 <details>
-<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 1 new papers</summary>
+<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 0 new papers</summary>
 
-- [Optimal Calibration and Power Limits for Large Language Model Watermark Detection](https://arxiv.org/abs/2612.46062) — 2026-12-29
+- No new papers today.
 
 </details>
 
@@ -57,10 +57,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Image and Video Watermarking
 
-**154 papers · newest first**
+**155 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting**<br><sub>Yang Chen, Yi Yu, Jiaming He et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting" src="https://arxiv.org/html/2612.48688v1/teaser.png"> | [Paper](https://arxiv.org/abs/2612.48688)<br>[PDF](https://arxiv.org/pdf/2612.48688)<br>`2612.48688` |
 | **Distortion-Aware Quantization Index Modulation for Image Watermarking**<br><sub>Chuntao Lin, Shijun Xiang</sub> | arXiv · eess.IV<br>**2026** | <img width="400" alt="Distortion-Aware Quantization Index Modulation for Image Watermarking" src="https://arxiv.org/html/2612.41750v1/test_image.png"> | [Paper](https://arxiv.org/abs/2612.41750)<br>[PDF](https://arxiv.org/pdf/2612.41750)<br>`2612.41750` |
 | **NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking**<br><sub>Inzamamul Alam, Md Tanvir Islam, Juhun Lee et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking" src="https://arxiv.org/html/2612.38113v1/Figure/teaser_1.png"> | [Paper](https://arxiv.org/abs/2612.38113)<br>[PDF](https://arxiv.org/pdf/2612.38113)<br>`2612.38113` |
 | **What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins**<br><sub>Chengguo Zhang, Ping Ping, Zhiying Zhu et al.</sub> | arXiv · cs.CV<br>**2026** | <img width="400" alt="What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins" src="https://arxiv.org/html/2612.27927v1/introduction.png"> | [Paper](https://arxiv.org/abs/2612.27927)<br>[PDF](https://arxiv.org/pdf/2612.27927)<br>`2612.27927` |
@@ -275,10 +276,11 @@ Papers first indexed during today's update, grouped by category.
 
 ## Text and LLM Watermarking
 
-**162 papers · newest first**
+**163 papers · newest first**
 
 | **Title & Authors** | **Venue/Year** | **Introduction** | **Links** |
 |:---|:---:|:---|:---:|
+| **UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling**<br><sub>Yunkai Zhao, Yanxue Jia, Binghui Wang</sub> | ICLR 2027<br>**2027** | — | [Paper](https://arxiv.org/abs/2612.48677)<br>[PDF](https://arxiv.org/pdf/2612.48677)<br>`2612.48677` |
 | **Optimal Calibration and Power Limits for Large Language Model Watermark Detection**<br><sub>Caixing Wang, Chao Ying, Xingdong Feng et al.</sub> | arXiv · stat.ML<br>**2026** | <img width="400" alt="Optimal Calibration and Power Limits for Large Language Model Watermark Detection" src="https://arxiv.org/html/2612.46062v1/Figure3_sim.png"> | [Paper](https://arxiv.org/abs/2612.46062)<br>[PDF](https://arxiv.org/pdf/2612.46062)<br>`2612.46062` |
 | **Spatial Localized Approach for LLM Watermarks Detection under Human Edits**<br><sub>Saptaswa Manna, Eeshan Modak, Shubhada Agrawal et al.</sub> | arXiv · stat.ML<br>**2026** | <img width="400" alt="Spatial Localized Approach for LLM Watermarks Detection under Human Edits" src="https://arxiv.org/html/2612.41934v1/llm_wm1.png"> | [Paper](https://arxiv.org/abs/2612.41934)<br>[PDF](https://arxiv.org/pdf/2612.41934)<br>`2612.41934` |
 | **Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark**<br><sub>Hongliang Liu, Yuhao Wu</sub> | arXiv · cs.CR<br>**2026** | — | [Paper](https://arxiv.org/abs/2612.40475)<br>[PDF](https://arxiv.org/pdf/2612.40475)<br>`2612.40475` |
