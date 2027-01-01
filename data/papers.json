@@ -1,7 +1,7 @@
 {
   "meta": {
     "failed_topics": [],
-    "last_updated": "2026-12-31T13:58:50.368488+00:00",
+    "last_updated": "2027-01-01T14:37:29.155475+00:00",
     "schema_version": 1
   },
   "topics": {
@@ -7196,6 +7196,26 @@
         "published": "2026-12-29",
         "title": "Optimal Calibration and Power Limits for Large Language Model Watermark Detection",
         "updated": "2026-12-29"
+      },
+      "2612.50197": {
+        "abs_url": "https://arxiv.org/abs/2612.50197",
+        "abstract": "Limited transparency in large language model (LLM) development motivates provenance analysis to distinguish independently developed models from derivatives. We introduce Matrix-weighted Attention Graph Energies (MAGE), a framework for extracting attention metrics that can be used as model fingerprints. MAGE represents self-attention as a matrix-weighted graph, with tokens as nodes and attention-weighted value-output projection matrices as edge weights. Inspired by this representation and the Laplacian quadratic energy form, we define three attention energy metrics. Each metric's layerwise profiles show high within-model Pearson correlations across the evaluated prompts. This consistency despite input-dependent attention supports their use as model fingerprints. To evaluate the utility of these profiles, we construct a model family classifier that compares the three metrics' z-score-normalized layerwise profiles using Dynamic Time Warping (DTW). With a fixed bank of 23 reference models from six families, the classifier achieves 25/30 accuracy on models outside the bank. Separately, predictions for three of four DeepSeek distilled models match their documented Qwen or Llama base lineages rather than their DeepSeek product identity. We also evaluate robustness under LoRA-based supervised fine-tuning: the fixed classifier retains correct family predictions for all 32 post-training checkpoints from 8 source models. These results suggest that MAGE captures consistent attention characteristics across prompts useful for model family identification and base-lineage analysis. Our code will be available at: https://github.com/piberius0421/mage_llm_fingerprint after acceptance.",
+        "arxiv_id": "2612.50197",
+        "authors": [
+          "Taekyun Lee",
+          "Chanyeong Jeong",
+          "Younho Jin",
+          "Hyo-Sung Ahn"
+        ],
+        "comment": "54 pages, 5 figures, 32 tables, including appendices",
+        "first_seen": "2027-01-01",
+        "introduction_image": "https://arxiv.org/html/2612.50197v1/figures/MAGE_main_figure/main_figure_v4-2_2.png",
+        "journal_reference": null,
+        "pdf_url": "https://arxiv.org/pdf/2612.50197",
+        "primary_category": "cs.LG",
+        "published": "2026-12-31",
+        "title": "MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting",
+        "updated": "2026-12-31"
       }
     },
     "Text and LLM Watermarking": {
