@@ -4,7 +4,7 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 
 > Updated automatically from arXiv. **Introduction** shows the first figure found in each paper's arXiv HTML page.
 
-**Last updated:** 2027-01-01 22:37 CST &nbsp; · &nbsp; **Indexed:** 459 unique papers
+**Last updated:** 2027-01-02 21:09 CST &nbsp; · &nbsp; **Indexed:** 459 unique papers
 
 ## Categories
 
@@ -13,7 +13,7 @@ Automatically updated arXiv papers about digital watermarking, generative AI pro
 - [Text and LLM Watermarking](#text-and-llm-watermarking) · 163 papers
 - [Model Ownership and Fingerprinting](#model-ownership-and-fingerprinting) · 137 papers
 
-## Today's additions · 2027-01-01
+## Today's additions · 2027-01-02
 
 Papers first indexed during today's update, grouped by category.
 
@@ -39,9 +39,9 @@ Papers first indexed during today's update, grouped by category.
 </details>
 
 <details>
-<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 1 new papers</summary>
+<summary><b><a href="#model-ownership-and-fingerprinting">Model Ownership and Fingerprinting</a></b> · 0 new papers</summary>
 
-- [MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting](https://arxiv.org/abs/2612.50197) — 2026-12-31
+- No new papers today.
 
 </details>
 
